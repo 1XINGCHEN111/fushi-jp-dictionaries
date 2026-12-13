@@ -60,6 +60,9 @@ if(legacy){document.querySelector('#version').textContent='返回正式版';docu
 else{document.querySelector('#why').hidden=true;document.querySelector('#suggest').hidden=true}
 function el(t,c,txt){const n=document.createElement(t);if(c)n.className=c;if(txt)n.textContent=txt;return n}
 function tidySample(stage,i,d){
+if(i===3)for(const a of stage.querySelectorAll('[data-sc-class="titleText"] a[data-path="gaiji/e04a.gif"]')){
+ (a.closest('.gloss-image-scroll')||a).replaceWith(d.createTextNode('・'))
+}
 const style=d.createElement('style')
 style.textContent='#stage .brg-言い換え例文G{border:0!important;margin:0!important;padding:0!important;text-indent:0!important}#stage .brg-言い換え例文{margin:0!important;text-indent:0!important}#stage .brg-言い換えG{border:0!important;padding:0!important}#stage .extraFold{display:block!important;margin:.22em 0!important;padding:0!important;text-indent:0!important;max-width:100%;clear:both}#stage .extraFold>summary{display:list-item!important;list-style:disclosure-closed inside!important;width:fit-content;cursor:pointer;font:normal 13px/1.65 sans-serif!important;color:light-dark(#285e59,#99d6cd)!important;background:light-dark(#285e5910,#99d6cd14);border-radius:.4em;padding:0 .45em;text-indent:0!important}#stage .extraFold[open]>summary{list-style-type:disclosure-open!important}'
 if(i===2)style.textContent+='#stage [data-sc-rect]{display:inline-flex!important;align-items:center;justify-content:center;box-sizing:border-box!important;font-size:12.5px!important;line-height:1!important;height:18px!important;min-width:18px!important;padding:0 2px!important;vertical-align:middle!important;margin:0 .25em 0 0!important;border-radius:3px}#stage [data-sc-rect]>*{line-height:1!important;font-size:inherit!important}#stage [data-sc-meaning]>[data-sc-a]:first-child>[data-sc-rect][data-sc-l3]{top:3px!important;margin:0!important}'

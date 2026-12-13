@@ -1,5 +1,7 @@
 # Fushi 日语词典 · 效果展示
 
+**[在线查看全部词典 · 切换词条、宽度和深浅模式](https://1xingchen111.github.io/fushi-jp-dictionaries/)**
+
 **[Google Drive 词典文件夹](https://drive.google.com/drive/folders/1gSWXNXX51SkRujbBm0yzFEyFL9LdMbdE?usp=drive_link)**　·　55 本词典　·　2026.12.13
 
 使用 Windows 版 Fushi 查词页面渲染，预览宽度 360 px。点击图片查看原图。

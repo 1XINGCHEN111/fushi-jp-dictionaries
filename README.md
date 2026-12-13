@@ -1,188 +1,190 @@
-# Fushi 日语词典
+# Fushi 日语词典 · 效果展示
 
-**[打开 Google Drive 词典文件夹](https://drive.google.com/drive/folders/1gSWXNXX51SkRujbBm0yzFEyFL9LdMbdE?usp=drive_link)**　·　[文件名与路径](catalog.json)　·　[SHA-256 校验值](SHA256SUMS)
+**[Google Drive 词典文件夹](https://drive.google.com/drive/folders/1gSWXNXX51SkRujbBm0yzFEyFL9LdMbdE?usp=drive_link)**　·　55 本词典　·　2026.12.13
 
-这份目录面向用 Fushi 读日文小说、看字幕和制作单词卡的人。可以从一句没看懂的台词开始，按需要选装几本，也可以在下方按九个分类浏览全部词典。
+使用 Windows 版 Fushi 查词页面渲染，预览宽度 360 px。点击图片查看原图。
 
-**2026.12.13 版**　｜　48 本释义词典 · 4 本词频词典 · 3 本音调词典  
-**55 个独立 ZIP**　｜　24 个 MDX 包 · 31 个 Yomitan 包 · 合计约 3.61 GiB
+[综合国语](#g1) · [表达与用法](#g2) · [日语语法](#g3) · [日中综合与双解](#g4) · [日中专项与多语语法](#g5) · [百科、图像与专名](#g6) · [词频](#g7) · [汉字、词源与用字](#g8) · [音调](#g9)
 
-> 词典文件放在 Google Drive。GitHub 的 **Code → Download ZIP** 只包含说明和清单。若云盘提示登录或申请访问，请按页面提示操作。
+<a id="g1"></a>
 
-## 先选哪几本
+## 综合国语 · 9 本
 
-| 使用场景 | 建议先装 | 可以解决的问题 |
-| --- | --- | --- |
-| 初读原版书 | 明鏡国語辞典、例解学習国語辞典12、小学館日中辞典 | 日文释义太难时先看简单解释，再核对中文 |
-| 读轻小说 | 新明解国語辞典、研究社 日本語複合動詞活用辞典、Jiten (Novel) | 人物情绪、动作和叙述中常见的复合动词 |
-| 看动画与日剧 | 日本語口語表現辞典、日本語俗語辞書、Jiten (Anime) | 台词中的省略、语气、流行说法 |
-| 辨析语法 | 日本語文型バンク、くらべてわかる日本語表現文型辞典、日本語文型辞典 三语版 | 接续、使用限制和相近句型替换 |
-| 写作和表达 | 使い方の分かる 類語例解辞典、日本語コロケーション辞典、品格語辞典 | 近义词差异、自然搭配和礼貌表达 |
-| 听力与跟读 | 三省堂 第八版音调、大辞林 第四版音调 | 同音词的音高变化。音调数字不能替代真人发音音频 |
+<table>
+<tr>
+<td valign="top" width="50%"><strong>大辞泉 第二版</strong><br><sub>空</sub><br><a href="preview/38.png"><img width="360" src="preview/38.png" alt="大辞泉 第二版 · 空"></a></td>
+<td valign="top" width="50%"><strong>大辞林　第四版</strong><br><sub>端</sub><br><a href="preview/39.png"><img width="360" src="preview/39.png" alt="大辞林　第四版 · 端"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>日本国語大辞典（第二版）</strong><br><sub>さすが</sub><br><a href="preview/40.png"><img width="360" src="preview/40.png" alt="日本国語大辞典（第二版） · さすが"></a></td>
+<td valign="top" width="50%"><strong>三省堂国語辞典　第八版</strong><br><sub>沼</sub><br><a href="preview/11.png"><img width="360" src="preview/11.png" alt="三省堂国語辞典　第八版 · 沼"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>現代国語例解辞典　第五版</strong><br><sub>開く</sub><br><a href="preview/12.png"><img width="360" src="preview/12.png" alt="現代国語例解辞典　第五版 · 開く"></a></td>
+<td valign="top" width="50%"><strong>三省堂 現代新国語辞典</strong><br><sub>見通し</sub><br><a href="preview/13.png"><img width="360" src="preview/13.png" alt="三省堂 現代新国語辞典 · 見通し"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>新明解国語辞典</strong><br><sub>恋</sub><br><a href="preview/14.png"><img width="360" src="preview/14.png" alt="新明解国語辞典 · 恋"></a></td>
+<td valign="top" width="50%"><strong>明鏡国語辞典 第三版</strong><br><sub>煮詰まる</sub><br><a href="preview/10.png"><img width="360" src="preview/10.png" alt="明鏡国語辞典 第三版 · 煮詰まる"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>例解学習国語辞典12</strong><br><sub>音</sub><br><a href="preview/37.png"><img width="360" src="preview/37.png" alt="例解学習国語辞典12 · 音"></a></td>
+<td width="50%"></td>
+</tr>
+</table>
 
-## 用几个词试试
+<a id="g2"></a>
 
-### 读到「見合わせる」，该怎么理解？
+## 表达与用法 · 20 本
 
-1. 先查 **研究社 日本語複合動詞活用辞典**，对比「顔を見合わせる」和「出発を見合わせる」。前者是互相看对方，后者表示暂缓出发。
-2. 再查 **実用日本語表現辞典**，按需要展开含义、用法和例文，看看它在正式场合怎么用。
-3. 最后用 **明鏡日汉双解辞典** 对照中文，确认例句中的意思。
+<table>
+<tr>
+<td valign="top" width="50%"><strong>日本語 語感の辞典</strong><br><sub>たくましい</sub><br><a href="preview/17.png"><img width="360" src="preview/17.png" alt="日本語 語感の辞典 · たくましい"></a></td>
+<td valign="top" width="50%"><strong>使い方の分かる 類語例解辞典</strong><br><sub>助ける</sub><br><a href="preview/23.png"><img width="360" src="preview/23.png" alt="使い方の分かる 類語例解辞典 · 助ける"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>研究社 日本語複合動詞活用辞典</strong><br><sub>乗り越える</sub><br><a href="preview/15.png"><img width="360" src="preview/15.png" alt="研究社 日本語複合動詞活用辞典 · 乗り越える"></a></td>
+<td valign="top" width="50%"><strong>日本語コロケーション辞典〔研究社〕</strong><br><sub>抱く</sub><br><a href="preview/24.png"><img width="360" src="preview/24.png" alt="日本語コロケーション辞典〔研究社〕 · 抱く"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>学研 用例でわかる四字熟語辞典</strong><br><sub>支離滅裂</sub><br><a href="preview/01.png"><img width="360" src="preview/01.png" alt="学研 用例でわかる四字熟語辞典 · 支離滅裂"></a></td>
+<td valign="top" width="50%"><strong>明鏡ことわざ成句使い方辞典</strong><br><sub>猿も木から落ちる</sub><br><a href="preview/02.png"><img width="360" src="preview/02.png" alt="明鏡ことわざ成句使い方辞典 · 猿も木から落ちる"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>新明解故事ことわざ辞典 第二版</strong><br><sub>完璧</sub><br><a href="preview/03.png"><img width="360" src="preview/03.png" alt="新明解故事ことわざ辞典 第二版 · 完璧"></a></td>
+<td valign="top" width="50%"><strong>学研 用例でわかる慣用句辞典</strong><br><sub>油を売る</sub><br><a href="preview/04.png"><img width="360" src="preview/04.png" alt="学研 用例でわかる慣用句辞典 · 油を売る"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>大修館 四字熟語辞典</strong><br><sub>四面楚歌</sub><br><a href="preview/05.png"><img width="360" src="preview/05.png" alt="大修館 四字熟語辞典 · 四面楚歌"></a></td>
+<td valign="top" width="50%"><strong>日本語口語表現辞典 第二版</strong><br><sub>ぶっちゃけ</sub><br><a href="preview/16.png"><img width="360" src="preview/16.png" alt="日本語口語表現辞典 第二版 · ぶっちゃけ"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>日本語俗語辞書</strong><br><sub>おたく</sub><br><a href="preview/20.png"><img width="360" src="preview/20.png" alt="日本語俗語辞書 · おたく"></a></td>
+<td valign="top" width="50%"><strong>ネット用語辞典「ネット王子」</strong><br><sub>orz</sub><br><a href="preview/30.png"><img width="360" src="preview/30.png" alt="ネット用語辞典「ネット王子」 · orz"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>実用日本語表現辞典</strong><br><sub>遺憾</sub><br><a href="preview/21.png"><img width="360" src="preview/21.png" alt="実用日本語表現辞典 · 遺憾"></a></td>
+<td valign="top" width="50%"><strong>無礼語辞典</strong><br><sub>でいい</sub><br><a href="preview/25.png"><img width="360" src="preview/25.png" alt="無礼語辞典 · でいい"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>品格語辞典</strong><br><sub>帰る</sub><br><a href="preview/26.png"><img width="360" src="preview/26.png" alt="品格語辞典 · 帰る"></a></td>
+<td valign="top" width="50%"><strong>絶賛語辞典</strong><br><sub>わがまま</sub><br><a href="preview/27.png"><img width="360" src="preview/27.png" alt="絶賛語辞典 · わがまま"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>全国方言辞典</strong><br><sub>こわい</sub><br><a href="preview/32.png"><img width="360" src="preview/32.png" alt="全国方言辞典 · こわい"></a></td>
+<td valign="top" width="50%"><strong>Weblio大阪弁</strong><br><sub>せや</sub><br><a href="preview/33.png"><img width="360" src="preview/33.png" alt="Weblio大阪弁 · せや"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>surasura 擬声語</strong><br><sub>うとうと</sub><br><a href="preview/18.png"><img width="360" src="preview/18.png" alt="surasura 擬声語 · うとうと"></a></td>
+<td valign="top" width="50%"><strong>擬音語・擬態語辞典</strong><br><sub>しとしと</sub><br><a href="preview/19.png"><img width="360" src="preview/19.png" alt="擬音語・擬態語辞典 · しとしと"></a></td>
+</tr>
+</table>
 
-### 同样是笑，「にやにや」和「にこにこ」有什么差别？
+<a id="g3"></a>
 
-在 **新日汉拟声拟态词词典** 里连续查这两个词。前者常带有暗自发笑的感觉，后者多形容笑眯眯的样子。再查「くすくす」「げらげら」，比较笑声的大小和方式。
+## 日语语法 · 3 本
 
-### 查词频和音调时看什么？
+<table>
+<tr>
+<td valign="top" width="50%"><strong>日本語文型バンク</strong><br><sub>ようになる</sub><br><a href="preview/06.png"><img width="360" src="preview/06.png" alt="日本語文型バンク · ようになる"></a></td>
+<td valign="top" width="50%"><strong>くらべてわかる日本語表現文型辞典</strong><br><sub>に応じて</sub><br><a href="preview/07.png"><img width="360" src="preview/07.png" alt="くらべてわかる日本語表現文型辞典 · に応じて"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>毎日のんびり日本語教師</strong><br><sub>に限って</sub><br><a href="preview/09.png"><img width="360" src="preview/09.png" alt="毎日のんびり日本語教師 · に限って"></a></td>
+<td width="50%"></td>
+</tr>
+</table>
 
-- 用「囁く」分别看 Jiten 综合、动画、小说三个词频。排名数字越小，表示它在该语料中越常见。排名不等于出现次数。
-- 用三省堂音调查「買う」和「飼う」。二者都读「かう」，本版样本分别是 ⓪ 和 ①。再查「会う」「合う」，二者都是 ①。
-- 目录中「大辞林」「三省堂」「新明解」各有释义包和音调包。只需要音调时可单独选第 09 类。
+<a id="g4"></a>
 
-## 下载和导入
+## 日中综合与双解 · 4 本
 
-1. 打开[云盘文件夹](https://drive.google.com/drive/folders/1gSWXNXX51SkRujbBm0yzFEyFL9LdMbdE?usp=drive_link)，按下方分类找到需要的单本 ZIP。准确文件名和子目录见 [catalog.json](catalog.json) 的 **path** 字段。
-2. 如果一次下载整个目录，先解开 Google Drive 额外打包的外层 ZIP，保留每本词典自己的 ZIP。
-3. 在 Fushi 的词典管理界面选择导入，先试一本。MDX 包内的样式、图片和其他配套资源应一并保留。
-4. 在日语查词设置里确认已启用，试查下方给出的词。词频和音调随匹配的词条显示，通常没有独立释义。
-5. 建议把语法、惯用句和口语放在前面，接着放常用国语词典。大型辞典、百科和人名可按需折叠，中文释义放最后，方便先读日文。
+<table>
+<tr>
+<td valign="top" width="50%"><strong>明鏡日汉双解辞典</strong><br><sub>見込む</sub><br><a href="preview/45.png"><img width="360" src="preview/45.png" alt="明鏡日汉双解辞典 · 見込む"></a></td>
+<td valign="top" width="50%"><strong>现代日汉双解词典（修订版）</strong><br><sub>足りる</sub><br><a href="preview/46.png"><img width="360" src="preview/46.png" alt="现代日汉双解词典（修订版） · 足りる"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>小学館3日中</strong><br><sub>頭</sub><br><a href="preview/47.png"><img width="360" src="preview/47.png" alt="小学館3日中 · 頭"></a></td>
+<td valign="top" width="50%"><strong>新世纪日汉双解大辞典</strong><br><sub>つい</sub><br><a href="preview/48.png"><img width="360" src="preview/48.png" alt="新世纪日汉双解大辞典 · つい"></a></td>
+</tr>
+</table>
 
-## 完整目录
+<a id="g5"></a>
 
-编号对应文件夹分类。表中名称采用 Fushi 内的显示名，可能与文件名略有不同。每本列出五个实查词，大小为压缩包大小。
+## 日中专项与多语语法 · 5 本
 
-### 01　综合国语 · 9 本
+<table>
+<tr>
+<td valign="top" width="50%"><strong>日语类义词群辞典双解版</strong><br><sub>歩く</sub><br><a href="preview/22.png"><img width="360" src="preview/22.png" alt="日语类义词群辞典双解版 · 歩く"></a></td>
+<td valign="top" width="50%"><strong>现代日本语副词用法辞典</strong><br><sub>とうとう</sub><br><a href="preview/42.png"><img width="360" src="preview/42.png" alt="现代日本语副词用法辞典 · とうとう"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>现代日语形容词用法词典</strong><br><sub>惜しい</sub><br><a href="preview/43.png"><img width="360" src="preview/43.png" alt="现代日语形容词用法词典 · 惜しい"></a></td>
+<td valign="top" width="50%"><strong>新日汉拟声拟态词词典 第2版</strong><br><sub>ぐったり</sub><br><a href="preview/44.png"><img width="360" src="preview/44.png" alt="新日汉拟声拟态词词典 第2版 · ぐったり"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>日本語文型辞典 三语版</strong><br><sub>からには</sub><br><a href="preview/08.png"><img width="360" src="preview/08.png" alt="日本語文型辞典 三语版 · からには"></a></td>
+<td width="50%"></td>
+</tr>
+</table>
 
-想快速理解现代用法，先看明鏡、三省堂。追溯历史用例时再展开日本国語大辞典。
+<a id="g6"></a>
 
-| 词典 | 格式 | MiB | 试查词 |
-| --- | --- | ---: | --- |
-| 大辞泉 第二版 | Yomitan | 392.7 | 雪 · 海 · 山 · 空 · 花 |
-| 大辞林　第四版 | Yomitan | 134.0 | 趣 · 風情 · 名残 · 気配 · 面影 |
-| 日本国語大辞典（第二版） | Yomitan | 936.2 | あはれ · もののあはれ · をかし · いみじ · ありがたい |
-| 三省堂国語辞典　第八版 | Yomitan | 35.0 | 沼 · 尊い · 盛る · 映える · 神 |
-| 現代国語例解辞典　第五版 | MDX | 24.5 | 上げる · 掛ける · 立つ · 変える · 切る |
-| 三省堂 現代新国語辞典 | MDX | 139.5 | 猫 · 水 · 気 · 全然 · 思い込む |
-| 新明解国語辞典 | MDX | 339.4 | 愛 · 恋 · 自由 · 常識 · 幸せ |
-| 明鏡国語辞典 第三版 | Yomitan | 46.8 | 姑息 · 失笑 · 檄を飛ばす · 潮時 · 煮詰まる |
-| 例解学習国語辞典12 | MDX | 337.2 | 育てる · 似る · 遊ぶ · 学ぶ · 走る |
+## 百科、图像与专名 · 4 本
 
-### 02　表达与用法 · 20 本
+<table>
+<tr>
+<td valign="top" width="50%"><strong>Pixiv Light [2026-11-27]</strong><br><sub>初音ミク</sub><br><a href="preview/29.png"><img width="360" src="preview/29.png" alt="Pixiv Light [2026-11-27] · 初音ミク"></a></td>
+<td valign="top" width="50%"><strong>JA Wikipedia [2022-12-01] (v1.6.1)</strong><br><sub>富士山</sub><br><a href="preview/34.png"><img width="360" src="preview/34.png" alt="JA Wikipedia [2022-12-01] (v1.6.1) · 富士山"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>きっずジャポニカ 新版</strong><br><sub>光合成</sub><br><a href="preview/35.png"><img width="360" src="preview/35.png" alt="きっずジャポニカ 新版 · 光合成"></a></td>
+<td valign="top" width="50%"><strong>Namegen</strong><br><sub>たもと</sub><br><a href="preview/36.png"><img width="360" src="preview/36.png" alt="Namegen · たもと"></a></td>
+</tr>
+</table>
 
-涵盖近义词、搭配、成句、口语、实用表达、方言和拟声拟态。查惯用句时尽量选中整个短语。
+<a id="g7"></a>
 
-| 词典 | 格式 | MiB | 试查词 |
-| --- | --- | ---: | --- |
-| 日本語 語感の辞典 | MDX | 4.0 | さっぱり · ずるい · あざやか · やさしい · たくましい |
-| 使い方の分かる 類語例解辞典 | Yomitan | 3.4 | 話す · 帰る · 望む · 選ぶ · 訪ねる |
-| 研究社 日本語複合動詞活用辞典 | MDX | 4.4 | 取り戻す · 引き出す · 飛び込む · 打ち切る · 乗り越える |
-| 日本語コロケーション辞典〔研究社〕 | MDX | 2.5 | 上げる · 崩れる · 見合わせる · 伝わる · 取れる |
-| 学研 用例でわかる四字熟語辞典 | MDX | 1.3 | 七転八起 · 一心不乱 · 支離滅裂 · 自画自賛 · 大器晩成 |
-| 明鏡ことわざ成句使い方辞典 | Yomitan | 1.2 | 馬の耳に念仏 · 猿も木から落ちる · 急がば回れ · 石の上にも三年 · 花より団子 |
-| 新明解故事ことわざ辞典 第二版 | MDX | 4.3 | 背水の陣 · 五十歩百歩 · 登竜門 · 破天荒 · 完璧 |
-| 学研 用例でわかる慣用句辞典 | MDX | 0.5 | 胸を張る · 頭が下がる · 目を丸くする · 口が堅い · 耳を疑う |
-| 大修館 四字熟語辞典 | MDX | 1.3 | 一蓮托生 · 森羅万象 · 呉越同舟 · 百花繚乱 · 因果応報 |
-| 日本語口語表現辞典 第二版 | Yomitan | 1.4 | なんとなく · それにしても · ひょっとして · ていうか · なんと |
-| 日本語俗語辞書 | Yomitan | 0.8 | アラサー · チャラい · フリーター · おたく · ツンデレ |
-| ネット用語辞典「ネット王子」 | Yomitan | 1.7 | orz · 垢 · 炎上 · ネタバレ · スレ |
-| 実用日本語表現辞典 | Yomitan | 8.4 | 鑑みる · 差し支えない · お手数 · ご査収 · 恐れ入ります |
-| 無礼語辞典 | MDX | 7.0 | あなた · いまだに · でいい · 普通 · さしあげる |
-| 品格語辞典 | MDX | 7.2 | 食べる · 行く · 来る · 帰る · 伝える |
-| 絶賛語辞典 | MDX | 8.6 | 斬新 · 卓越 · 視野が広い · 抜群 · 素晴らしい |
-| 全国方言辞典 | Yomitan | 0.3 | こわい · めんこい · しんどい · いずい · なんぼ |
-| Weblio大阪弁 | Yomitan | 0.3 | ほんま · しんどい · せや · おもろい · ちゃう |
-| surasura 擬声語 | Yomitan | 0.1 | すやすや · うとうと · ぐったり · ぐずぐず · にやにや |
-| 擬音語・擬態語辞典 | Yomitan | 0.3 | ぽつぽつ · ぱらぱら · じめじめ · びしょびしょ · ぽたぽた |
+## 词频 · 4 本
 
-### 03　日语语法 · 3 本
+<table>
+<tr>
+<td valign="top" width="50%"><strong>JPDBv2㋕</strong><br><sub>彼 · 走る · 振り返る</sub><br><a href="preview/49.png"><img width="360" src="preview/49.png" alt="JPDBv2㋕ · 彼 · 走る · 振り返る"></a></td>
+<td valign="top" width="50%"><strong>Jiten</strong><br><sub>彼 · 走る · 振り返る</sub><br><a href="preview/50.png"><img width="360" src="preview/50.png" alt="Jiten · 彼 · 走る · 振り返る"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>Jiten (Anime)</strong><br><sub>彼 · 走る · 振り返る</sub><br><a href="preview/51.png"><img width="360" src="preview/51.png" alt="Jiten (Anime) · 彼 · 走る · 振り返る"></a></td>
+<td valign="top" width="50%"><strong>Jiten (Novel)</strong><br><sub>彼 · 走る · 振り返る</sub><br><a href="preview/52.png"><img width="360" src="preview/52.png" alt="Jiten (Novel) · 彼 · 走る · 振り返る"></a></td>
+</tr>
+</table>
 
-对比接续、使用场合和例句。可以直接用假名查句型。
+<a id="g8"></a>
 
-| 词典 | 格式 | MiB | 试查词 |
-| --- | --- | ---: | --- |
-| 日本語文型バンク | MDX | 1.5 | てみる · てくる · ていく · ようにする · てあげる |
-| くらべてわかる日本語表現文型辞典 | Yomitan | 1.1 | にとって · によって · に比べて · に関して · に応じて |
-| 毎日のんびり日本語教師 | Yomitan | 0.7 | や否や · なり · そばから · たところで · といえども |
+## 汉字、词源与用字 · 3 本
 
-### 04　日中综合与双解 · 4 本
+<table>
+<tr>
+<td valign="top" width="50%"><strong>語源由来辞典</strong><br><sub>こんにゃく</sub><br><a href="preview/28.png"><img width="360" src="preview/28.png" alt="語源由来辞典 · こんにゃく"></a></td>
+<td valign="top" width="50%"><strong>使える！用字用語辞典 第2版</strong><br><sub>つとめる</sub><br><a href="preview/31.png"><img width="360" src="preview/31.png" alt="使える！用字用語辞典 第2版 · つとめる"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>新選漢和辞典</strong><br><sub>辻</sub><br><a href="preview/41.png"><img width="360" src="preview/41.png" alt="新選漢和辞典 · 辻"></a></td>
+<td width="50%"></td>
+</tr>
+</table>
 
-同一动词有多种译法时，先按例句选义项。
+<a id="g9"></a>
 
-| 词典 | 格式 | MiB | 试查词 |
-| --- | --- | ---: | --- |
-| 明鏡日汉双解辞典 | Yomitan | 13.5 | 上がる · 下がる · 落ちる · 出る · 付く |
-| 现代日汉双解词典（修订版） | MDX | 6.2 | 通す · 合わせる · 引く · 済む · 足りる |
-| 小学館3日中 | Yomitan | 15.1 | 頭 · 鼻 · 耳 · 顔 · 足 |
-| 新世纪日汉双解大辞典 | MDX | 35.1 | 間 · 道 · 頃 · 所 · 先 |
+## 音调 · 3 本
 
-### 05　日中专项与多语语法 · 5 本
-
-适合在中文辅助下比较语法、语气和近义词。
-
-| 词典 | 格式 | MiB | 试查词 |
-| --- | --- | ---: | --- |
-| 日语类义词群辞典双解版 | MDX | 7.8 | 走る · 笑う · 叱る · 疲れる · 泣く |
-| 现代日本语副词用法辞典 | MDX | 0.8 | つい · ついに · とうとう · ようやく · やっと |
-| 现代日语形容词用法词典 | MDX | 0.8 | 重い · 軽い · 深い · 浅い · 辛い |
-| 新日汉拟声拟态词词典 第2版 | MDX | 0.7 | にやにや · にこにこ · くすくす · げらげら · にっこり |
-| 日本語文型辞典 三语版 | MDX | 3.3 | どころか · にかかわらず · からには · ものなら · だけあって |
-
-### 06　百科、图像与专名 · 4 本
-
-碰到人物、作品、专名或背景知识时再查看。百科内容以收录日期为准。
-
-| 词典 | 格式 | MiB | 试查词 |
-| --- | --- | ---: | --- |
-| Pixiv Light [2026-11-27] | Yomitan | 66.9 | 中二病 · 猫耳 · 擬人化 · ヤンデレ · ギャップ萌え |
-| JA Wikipedia [2022-12-01] (v1.6.1) | Yomitan | 210.3 | 夏目漱石 · 枕草子 · 百人一首 · 紫式部 · 平安時代 |
-| きっずジャポニカ 新版 | Yomitan | 492.9 | 虹 · 火山 · 日食 · 恐竜 · 太陽系 |
-| Namegen | Yomitan | 289.8 | すずき · やまだ · いとう · わたなべ · たなか |
-
-### 07　词频 · 4 本
-
-四本使用相同的试查词，便于对照不同语料。
-
-| 词典 | 格式 | MiB | 试查词 |
-| --- | --- | ---: | --- |
-| JPDBv2㋕ | Yomitan | 5.9 | 彼 · 走る · 振り返る · 囁く · 首 |
-| Jiten | Yomitan | 7.8 | 彼 · 走る · 振り返る · 囁く · 首 |
-| Jiten (Anime) | Yomitan | 3.2 | 彼 · 走る · 振り返る · 囁く · 首 |
-| Jiten (Novel) | Yomitan | 5.5 | 彼 · 走る · 振り返る · 囁く · 首 |
-
-### 08　汉字、词源与用字 · 3 本
-
-单个汉字查汉和，辨别同音异字时用假名查用字词典。
-
-| 词典 | 格式 | MiB | 试查词 |
-| --- | --- | ---: | --- |
-| 語源由来辞典 | Yomitan | 1.8 | 大丈夫 · 油断 · こんにゃく · 面白い · かっぱ |
-| 使える！用字用語辞典 第2版 | MDX | 3.1 | とる · あらわす · こえる · のぼる · つく |
-| 新選漢和辞典 | MDX | 69.8 | 峠 · 辻 · 働 · 榊 · 込 |
-
-### 09　音调 · 3 本
-
-按指定读音查看音调。多音词可能同时列出几种结果。
-
-| 词典 | 格式 | MiB | 试查词 |
-| --- | --- | ---: | --- |
-| 大辞林 第四版 | Yomitan | 2.2 | 石 · 意志 · 医師 · 風 · 風邪 |
-| 三省堂 第八版 | Yomitan | 0.7 | 会う · 合う · 買う · 飼う · 書く |
-| 新明解 第八版 | Yomitan | 1.3 | 雲 · 蜘蛛 · 今 · 居間 · 春 |
-
-## 排版与兼容性
-
-- **小屏阅读**　部分长注释、惯用句和振假名已调整换行。复杂对比表保留表内横向滚动。
-- **长词条**　《日本国語大辞典》的书证、《大辞泉》的用法和类语等可按需展开。短释义尽量直接显示。
-- **近义词**　《使い方の分かる 類語例解辞典》和《日语类义词群辞典双解版》默认展示对比表。
-- **图像**　《きっずジャポニカ》把多张图版合在一起，《Namegen》用图表展示姓名写法分布。
-- **已知限制**　部分 MDX 词条没有独立读音字段。遇到多个读音时，Fushi 可能把它们另列一组。看到重复标题时先核对读音和释义。
-- **测试范围**　Windows 版 Fushi 本地导入和查词页面抽样，覆盖 260、360、640 px 宽度与深浅主题。手机实机和其他阅读器的显示可能不同。
-
-## 文件核对与反馈
-
-本版清单基于本地正式包生成。55 个 ZIP 均经过完整性检查和重新导入核对。Windows 用户可在单本 ZIP 所在目录运行以下 PowerShell 命令，把结果与 [SHA256SUMS](SHA256SUMS) 中同名文件对应的一行比较。
-
-    Get-FileHash -LiteralPath '新世纪日汉双解大辞典 重制版.zip' -Algorithm SHA256
-
-如果发现漏查、文字重叠、图片缺失或折叠异常，欢迎[提交问题](https://github.com/1XINGCHEN111/fushi-jp-dictionaries/issues/new)。请附上词典名、查询词、Fushi 版本、设备和截图，截图前请遮住无关的个人内容。
-
-词典正文、配图及相关资源的权利归各自权利人所有。请按各词典适用的授权条件使用。
+<table>
+<tr>
+<td valign="top" width="50%"><strong>大辞林 第四版</strong><br><sub>石 · 意志 · 医師</sub><br><a href="preview/53.png"><img width="360" src="preview/53.png" alt="大辞林 第四版 · 石 · 意志 · 医師"></a></td>
+<td valign="top" width="50%"><strong>三省堂 第八版</strong><br><sub>会う · 合う · 買う</sub><br><a href="preview/54.png"><img width="360" src="preview/54.png" alt="三省堂 第八版 · 会う · 合う · 買う"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><strong>新明解 第八版</strong><br><sub>雲 · 蜘蛛 · 今</sub><br><a href="preview/55.png"><img width="360" src="preview/55.png" alt="新明解 第八版 · 雲 · 蜘蛛 · 今"></a></td>
+<td width="50%"></td>
+</tr>
+</table>

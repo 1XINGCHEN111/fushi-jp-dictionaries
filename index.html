@@ -69,6 +69,20 @@ style.textContent='#stage .brg-言い換え例文G{border:0!important;margin:0!i
 if(i===2)style.textContent+='#stage [data-sc-rect]{display:inline-flex!important;align-items:center;justify-content:center;box-sizing:border-box!important;font-size:12.5px!important;line-height:1!important;height:18px!important;min-width:18px!important;padding:0 2px!important;vertical-align:middle!important;margin:0 .25em 0 0!important;border-radius:3px}#stage [data-sc-rect]>*{line-height:1!important;font-size:inherit!important}#stage [data-sc-meaning]>[data-sc-a]:first-child>[data-sc-rect][data-sc-l3]{top:3px!important;margin:0!important}'
 if(i===8)style.textContent+='#stage [data-sc-sanko] [data-sc-meaning]:has(>[data-sc-fbox]){text-indent:0!important;padding-inline-start:0!important;margin-inline-start:0!important}#stage [data-sc-fbox][data-sc-class="注意"]{display:inline-flex!important;align-items:center!important;gap:.2em!important;vertical-align:baseline!important;text-indent:0!important;padding:.1em .32em!important;margin:0 .25em 0 0!important;line-height:1.25!important}#stage [data-sc-fbox][data-sc-class="注意"]>[data-sc-img]{display:none!important}#stage [data-sc-fbox][data-sc-class="注意"]:before{content:"✓";font-size:.9em}#stage [data-sc-sanko] [data-sc-red]:has(>[data-sc-img][data-sc-alt="［参考］"]):has(+[data-sc-fbox]){display:none!important}'
 if(i===9)style.textContent+='#stage dic-item head2 headword:first-child,#stage dic-item head2 headword:first-child em{color:light-dark(#cb0000,#ff8067)!important;font-weight:650!important;font-style:normal!important;margin-inline-end:0!important}#stage dic-item head2 headword:is(.参考表記,.標準表記){margin-inline:0!important;padding-inline:0!important}#stage dic-item head2 posg{margin-inline-start:.1em!important}'
+if(i===32){
+ for(const fold of stage.querySelectorAll('details.rd-ex'))fold.open=!fold.querySelector('summary')?.textContent.trim().startsWith('ほか')
+ return
+}
+if(i===15||i===17){
+ for(const row of stage.querySelectorAll('.entry-field,.entry-container .section')){
+ const tag=row.firstElementChild
+ if(!tag?.matches('[data-txt-len],.section-label'))continue
+ const body=d.createElement('div')
+ while(tag.nextSibling)body.append(tag.nextSibling)
+ row.append(body);row.classList.add('labelRow')
+ }
+ style.textContent+='#stage .labelRow{display:grid!important;grid-template-columns:max-content minmax(0,1fr);align-items:start;column-gap:.38em;text-indent:0!important}#stage .labelRow>:first-child{position:static!important;float:none!important;width:auto!important;margin:.08em 0 0!important;white-space:nowrap!important}#stage .labelRow>:last-child,#stage .labelRow .section-content{min-width:0!important;margin:0!important;padding:0!important;text-indent:0!important;overflow-wrap:anywhere}'
+}
 d.head.append(style)
 function wrap(first,last,label){
 let box=d.createElement('details'),sum=d.createElement('summary')

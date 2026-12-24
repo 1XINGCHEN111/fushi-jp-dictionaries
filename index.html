@@ -323,7 +323,7 @@ nav details{margin-top:6px}
 </defs></svg>
 <div id="veil"></div>
 <style>.links24{display:flex;gap:8px;margin-bottom:11px}.links24 a{flex:1;text-align:center;text-decoration:none;color:inherit;font-size:13px;font-weight:600;border:1px solid var(--line,#b6bdb8);border-radius:7px;padding:7px 1px}.links24 a:first-child{background:#1b5a51;color:#fff;border-color:transparent}.links24 a:hover{opacity:.8}aside>.links24{margin:0 16px 12px}</style><aside id="catalog"><header><div class="brand"><svg><use href="#book"/></svg>日语词典合集<span id="total"></span><button class="mobile icon" id="close" aria-label="关闭目录">✕</button></div>
-<div class="links24"><a id="swap24" href="compare.html">原版对比</a><a href="https://drive.google.com/drive/folders/1gSWXNXX51SkRujbBm0yzFEyFL9LdMbdE?usp=drive_link" target="_blank" rel="noopener">云盘下载 ↗</a></div><label class="find"><svg><use href="#search"/></svg><input type="search" id="q" aria-label="搜词典或示例词" placeholder="搜词典或示例词" autocomplete="off"></label>
+<div class="links24"><a href="https://drive.google.com/drive/folders/1gSWXNXX51SkRujbBm0yzFEyFL9LdMbdE?usp=drive_link" target="_blank" rel="noopener">云盘下载 ↗</a></div><label class="find"><svg><use href="#search"/></svg><input type="search" id="q" aria-label="搜词典或示例词" placeholder="搜词典或示例词" autocomplete="off"></label>
 <button id="shelf-link" aria-pressed="false"><svg aria-hidden="true"><use href="#g-guide"/></svg><span id="shelf-label"></span><svg aria-hidden="true"><use href="#chev"/></svg></button></header>
 <nav aria-label="词典目录"></nav><div id="none" hidden>未找到词典或示例词<button id="clear">清空搜索</button></div></aside>
 <main><div class="top">
@@ -595,7 +595,6 @@ async function load24(b){
 }
 function paint(){
  if(shelf||!book)return;
- $('#swap24').href='compare.html#'+book.seq+'-'+(wordIndex<10?wordIndex:0)+'-';
  if(!book.ready){let sample=fr.contentDocument?.getElementById('sample');if(sample)sample.textContent='加载词条…';load24(book);return}
  const entry=book.words[wordIndex],doc=fr.contentDocument;
  if(!doc?.getElementById('sample'))return;

@@ -1,10 +1,9 @@
 [
   {
-    "id": 1,
+    "id": 5,
     "title": "日本語文型バンク",
-    "path": "01 语法与句型/01 日本語文型バンク.zip",
-    "format": "MDX",
-    "bytes": 1437811,
+    "format": "Yomitan",
+    "category": "语法与句型",
     "words": [
       "だけに",
       "てしまう",
@@ -17,39 +16,40 @@
       "ながら",
       "について"
     ],
-    "category": "语法与句型",
-    "preview": "index.html#55-1",
-    "sha256": "2f0bea7ae6b6dead97714825c0bcac6816998272bd17a3a7609a31cc1745c8e0"
+    "path": "普通版/01 语法与句型/05 日本語文型バンク（无振假名）.zip",
+    "bytes": 2324448,
+    "sha256": "20f21a0c13a0f3c091db97d9c715b872f36ebd71dd644bac2dee0afdf8d962bf",
+    "drive": "https://drive.google.com/file/d/10UnRf8lYebDqJmgKg5yheIp0GSLQrtS9/view?usp=sharing",
+    "preview": "index.html#d05-1",
+    "ink": {
+      "path": "墨水屏版/01 语法与句型/05 日本語文型バンク（无振假名）.zip",
+      "bytes": 2324506,
+      "sha256": "9bb2127c05b9ef4ced220b18f3a4a8607155f790849984ceecb53b5fc217fef9",
+      "drive": "https://drive.google.com/file/d/1q1v0c30pdigs30StPZ_Ehpcv91SNQnS5/view?usp=sharing",
+      "preview": "ink.html#d05-1"
+    },
+    "withFurigana": {
+      "standard": {
+        "path": "普通版/01 语法与句型/05b 日本語文型バンク.zip",
+        "bytes": 3371747,
+        "sha256": "545cc6c3d3a3db3417a0787779461f4a59ef84e2fd3e06dd04c21e9f66f435c8",
+        "drive": "https://drive.google.com/file/d/1jXe4omepIC5VHp__sxuQ-wq2Gy3wloIQ/view?usp=sharing",
+        "preview": "index.html#d05b-1"
+      },
+      "ink": {
+        "path": "墨水屏版/01 语法与句型/05b 日本語文型バンク.zip",
+        "bytes": 3371863,
+        "sha256": "b6fdcdb9af161dd1beb5a39299bb5daa9f7966c570c810bc8e972dc934c9d785",
+        "drive": "https://drive.google.com/file/d/1THiv65ggeGMl-6edVgHWYEDcRNbeiRUe/view?usp=sharing",
+        "preview": "ink.html#d05b-1"
+      }
+    }
   },
   {
-    "id": 2,
-    "title": "日本語文型辞典 改訂版",
-    "path": "01 语法与句型/02 日本語文型辞典 改訂版.zip",
-    "format": "Yomitan",
-    "bytes": 3790239,
-    "words": [
-      "ものの",
-      "ことはない",
-      "ことになる",
-      "にこたえ",
-      "ところが",
-      "てみる",
-      "てある",
-      "からには",
-      "まい",
-      "わけだ",
-      "ばかり"
-    ],
-    "category": "语法与句型",
-    "preview": "index.html#57-1",
-    "sha256": "36a8112783ab35f34907198b421e198c95d4895edbd5e231fc3ed353d950aae9"
-  },
-  {
-    "id": 3,
+    "id": 6,
     "title": "くらべてわかる日本語表現文型辞典",
-    "path": "01 语法与句型/03 くらべてわかる日本語表現文型辞典.zip",
     "format": "Yomitan",
-    "bytes": 1720798,
+    "category": "语法与句型",
     "words": [
       "にもかかわらず",
       "ものの",
@@ -62,16 +62,54 @@
       "ばかり",
       "うちに"
     ],
-    "category": "语法与句型",
-    "preview": "index.html#54-1",
-    "sha256": "699eb2f6c87c990a84db13815136182e777299c2293f456bdc5ffb81a6159678"
+    "path": "普通版/01 语法与句型/06 くらべてわかる日本語表現文型辞典.zip",
+    "bytes": 1634042,
+    "sha256": "3bc0000058b225ef12778ac16f7746cd55279f9c78a0ace8d598986a6d36aeb6",
+    "drive": "https://drive.google.com/file/d/1YiwzKFJXK9Ml7u4j2Kmi1UNhm0SdQqPV/view?usp=sharing",
+    "preview": "index.html#d06-1",
+    "ink": {
+      "path": "墨水屏版/01 语法与句型/06 くらべてわかる日本語表現文型辞典.zip",
+      "bytes": 1634374,
+      "sha256": "91ee44e23617ea5c93ed0460c30e5efff455896e6c7521eae9eee6bb6b3c6116",
+      "drive": "https://drive.google.com/file/d/1BZR7GoX7K2XDQxyD1ZOY1L8TQiGA8CY_/view?usp=sharing",
+      "preview": "ink.html#d06-1"
+    }
   },
   {
-    "id": 4,
-    "title": "毎日のんびり日本語教師",
-    "path": "01 语法与句型/04 毎日のんびり日本語教師.zip",
+    "id": 7,
+    "title": "日本語文型辞典 改訂版",
     "format": "Yomitan",
-    "bytes": 835298,
+    "category": "语法与句型",
+    "words": [
+      "ものの",
+      "ことはない",
+      "ことになる",
+      "にこたえ",
+      "ところが",
+      "てみる",
+      "てある",
+      "からには",
+      "まい",
+      "わけだ"
+    ],
+    "path": "普通版/01 语法与句型/07 日本語文型辞典 改訂版.zip",
+    "bytes": 3561843,
+    "sha256": "d11ef1d34e0654fcb4fff9434501cf42848912e1f50e5c3dbc551994ba061b2c",
+    "drive": "https://drive.google.com/file/d/1l4a5sTXOKOc65LfDiwxfWOfGpztKb3Ku/view?usp=sharing",
+    "preview": "index.html#d07-1",
+    "ink": {
+      "path": "墨水屏版/01 语法与句型/07 日本語文型辞典 改訂版.zip",
+      "bytes": 3562167,
+      "sha256": "ddceb3bd467358c0639761ff761b3c26235ac56d0892a6a4cad16078d640c5f2",
+      "drive": "https://drive.google.com/file/d/1C-8abN8LzSfyz1AmLIwATVTKvglpD8dL/view?usp=sharing",
+      "preview": "ink.html#d07-1"
+    }
+  },
+  {
+    "id": 8,
+    "title": "毎日のんびり日本語教師",
+    "format": "Yomitan",
+    "category": "语法与句型",
     "words": [
       "かと思いきや",
       "ぬ",
@@ -84,16 +122,24 @@
       "ざるを得ない",
       "どころか"
     ],
-    "category": "语法与句型",
-    "preview": "index.html#12-1",
-    "sha256": "e7eca5ea577017218aac12bbce8e2388f68df2cd653757954e94775d71830668"
+    "path": "普通版/01 语法与句型/08 毎日のんびり日本語教師.zip",
+    "bytes": 1444124,
+    "sha256": "31d82f0a556e2069a05eca7985ae7407d4bb29400dc3292ef04f5f9f9c5139c1",
+    "drive": "https://drive.google.com/file/d/115EfwlX2O1sH6eDRqddio3Pz9JO6KERx/view?usp=sharing",
+    "preview": "index.html#d08-1",
+    "ink": {
+      "path": "墨水屏版/01 语法与句型/08 毎日のんびり日本語教師.zip",
+      "bytes": 1444464,
+      "sha256": "1898d2c63c7380503295a8d3b12e54d852b01fc85be2d5403f5691fa79625718",
+      "drive": "https://drive.google.com/file/d/13RutjaqmseGeD4Ijsg3rRcI-7QxR_JzF/view?usp=sharing",
+      "preview": "ink.html#d08-1"
+    }
   },
   {
-    "id": 5,
+    "id": 9,
     "title": "絵でわかる日本語",
-    "path": "01 语法与句型/05 絵でわかる日本語.zip",
     "format": "Yomitan",
-    "bytes": 111045483,
+    "category": "语法与句型",
     "words": [
       "てしまう",
       "ばかり",
@@ -106,16 +152,24 @@
       "かける",
       "ながら"
     ],
-    "category": "语法与句型",
-    "preview": "index.html#11-1",
-    "sha256": "db09bd52e3ddf85dde7a046f35c73b49d4c4573d3749da1b5e784013084b8385"
+    "path": "普通版/01 语法与句型/09 絵でわかる日本語.zip",
+    "bytes": 111315708,
+    "sha256": "746117d870d9efb357273e0da9a0dc31cc05f524e1a404a2371723cfba86a527",
+    "drive": "https://drive.google.com/file/d/1vxh5pv8R_jfYJld4cpbcrzmA0hvIGRVu/view?usp=sharing",
+    "preview": "index.html#d09-1",
+    "ink": {
+      "path": "墨水屏版/01 语法与句型/09 絵でわかる日本語.zip",
+      "bytes": 111316042,
+      "sha256": "6ebc1b64857a03498b53b64dcc9cb10b26032f1f62b290bb17f2bd16efce83c1",
+      "drive": "https://drive.google.com/file/d/1SMHPIB_-Ek1HNRSZrlEPUrDGsjrXKfzD/view?usp=sharing",
+      "preview": "ink.html#d09-1"
+    }
   },
   {
-    "id": 6,
+    "id": 14,
     "title": "研究社 日本語複合動詞活用辞典",
-    "path": "02 词语用法与搭配/06 研究社 日本語複合動詞活用辞典.zip",
     "format": "Yomitan",
-    "bytes": 2883952,
+    "category": "词语用法与搭配",
     "words": [
       "見合わせる",
       "思い込む",
@@ -128,16 +182,24 @@
       "受け取る",
       "書き直す"
     ],
-    "category": "词语用法与搭配",
-    "preview": "index.html#61-1",
-    "sha256": "5535c9cd967527c1a56c4daa117852d6682325e2ecbe690366dd7f909585bece"
+    "path": "普通版/02 词语用法与搭配/14 研究社 日本語複合動詞活用辞典.zip",
+    "bytes": 2991296,
+    "sha256": "7e62bb361289a216cf2f68506ae59ed8ddc480434ea48f4c78e5bc8917b64f3d",
+    "drive": "https://drive.google.com/file/d/1b-Nu1Dl7zw_5z10u7YbfjcO9EPI9OYuA/view?usp=sharing",
+    "preview": "index.html#d14-1",
+    "ink": {
+      "path": "墨水屏版/02 词语用法与搭配/14 研究社 日本語複合動詞活用辞典.zip",
+      "bytes": 2991346,
+      "sha256": "598a14701e2154dbfba90c6d9078bafec9066834bc86b1796be25d58b9e84034",
+      "drive": "https://drive.google.com/file/d/10EhYnfYb3sKXsS8BjrmtD8o-PS2cdsI6/view?usp=sharing",
+      "preview": "ink.html#d14-1"
+    }
   },
   {
-    "id": 7,
+    "id": 15,
     "title": "研究社 日本語コロケーション辞典",
-    "path": "02 词语用法与搭配/07 研究社 日本語コロケーション辞典.zip",
-    "format": "MDX",
-    "bytes": 36013452,
+    "format": "Yomitan",
+    "category": "词语用法与搭配",
     "words": [
       "積む",
       "匂う",
@@ -150,60 +212,114 @@
       "高い",
       "守る"
     ],
-    "category": "词语用法与搭配",
-    "preview": "index.html#104-1",
-    "sha256": "f8e4839ce57284e5b6ddfab2c76af16c80fee6a07d286b641674d08991853397"
+    "path": "普通版/02 词语用法与搭配/15 研究社 日本語コロケーション辞典.zip",
+    "bytes": 9600140,
+    "sha256": "e47902bbc55747eec00e1c915ee9b6fc73b330294d7cfde92dbd0ba1d0d26986",
+    "drive": "https://drive.google.com/file/d/1XuG4WQW47brCR3XxnFj4P40_3tAbdZBX/view?usp=sharing",
+    "preview": "index.html#d15-1",
+    "ink": {
+      "path": "墨水屏版/02 词语用法与搭配/15 研究社 日本語コロケーション辞典.zip",
+      "bytes": 9132263,
+      "sha256": "b93fb9603f4e88b273ebb046e8f6a6a9c7c8ad140370f659ad83569aeeb5af38",
+      "drive": "https://drive.google.com/file/d/14WnqP8b9KmqLVLkIqRxR5oEzYTirwQ9r/view?usp=sharing",
+      "preview": "ink.html#d15-1"
+    }
   },
   {
-    "id": 8,
+    "id": 16,
     "title": "现代日本语副词用法辞典",
-    "path": "02 词语用法与搭配/08 现代日本语副词用法辞典.zip",
-    "format": "MDX",
-    "bytes": 835355,
+    "format": "Yomitan",
+    "category": "词语用法与搭配",
     "words": [
-      "せっかく",
-      "わざわざ",
-      "どうしても",
-      "さすが",
-      "なんとなく",
       "いっそ",
       "かえって",
-      "とうとう",
       "つい",
-      "思わず"
+      "思わず",
+      "いささか",
+      "あっという間",
+      "あまり",
+      "あわや",
+      "いかに",
+      "いざ"
     ],
-    "category": "词语用法与搭配",
-    "preview": "index.html#59-1",
-    "sha256": "41fc053ae3e058b3563fd94a7fea5d9c3fcfe05e18f2f26466f6145a3c31e8a9"
+    "path": "普通版/02 词语用法与搭配/16 现代日本语副词用法辞典.zip",
+    "bytes": 1782648,
+    "sha256": "89a1952e365fc86a9406335986a7b305b0b1021a5ff54fbf1892ac5cf8daa001",
+    "drive": "https://drive.google.com/file/d/1dVdRUrw1qkDVa9Smu3VMcmH8kT36-omc/view?usp=sharing",
+    "preview": "index.html#d16-1",
+    "ink": {
+      "path": "墨水屏版/02 词语用法与搭配/16 现代日本语副词用法辞典.zip",
+      "bytes": 1782963,
+      "sha256": "e2f16d24a3ce56d6f704f16e488b9fc94da56cd9505eb2348444e327100bafc1",
+      "drive": "https://drive.google.com/file/d/1ePxDXNc4hZv8VjNqf3a_JVyPzTBRV3fQ/view?usp=sharing",
+      "preview": "ink.html#d16-1"
+    }
   },
   {
-    "id": 9,
+    "id": 17,
     "title": "现代日语形容词用法词典",
-    "path": "02 词语用法与搭配/09 现代日语形容词用法词典.zip",
-    "format": "MDX",
-    "bytes": 806781,
+    "format": "Yomitan",
+    "category": "词语用法与搭配",
     "words": [
       "切ない",
       "懐かしい",
       "惜しい",
-      "もったいない",
-      "おかしい",
       "寂しい",
-      "かわいい",
-      "うれしい",
       "怖い",
-      "やさしい"
+      "やさしい",
+      "あおい",
+      "あかい",
+      "あかぬけした",
+      "あたたかい"
     ],
-    "category": "词语用法与搭配",
-    "preview": "index.html#60-1",
-    "sha256": "7f73b2debc1b8310700b97885b972a99bc980dcbe67e8cb7512431a076caf3e0"
+    "path": "普通版/02 词语用法与搭配/17 现代日语形容词用法词典.zip",
+    "bytes": 1772226,
+    "sha256": "c35ba3ac42f9d5b7f2f900a747fc828ce0093192e0a77a31980b79091f20f08c",
+    "drive": "https://drive.google.com/file/d/1TBVeLTLkwm3RcA7fPBigHdRgQeWQVi69/view?usp=sharing",
+    "preview": "index.html#d17-1",
+    "ink": {
+      "path": "墨水屏版/02 词语用法与搭配/17 现代日语形容词用法词典.zip",
+      "bytes": 1772539,
+      "sha256": "c6f6854d467cfa1f18a34130f8c5aec8ce387f011d298d2e4537781915675a11",
+      "drive": "https://drive.google.com/file/d/1u75XrDGmDbgfxxzq0nLv8f8qVZRQGSMR/view?usp=sharing",
+      "preview": "ink.html#d17-1"
+    }
   },
   {
-    "id": 10,
-    "title": "実用日本語表現辞典",
-    "path": "02 词语用法与搭配/10 実用日本語表現辞典.zip",
+    "id": 35,
+    "title": "小学館 数え方の辞典",
     "format": "Yomitan",
-    "bytes": 9633106,
+    "category": "词语用法与搭配",
+    "words": [
+      "豆腐",
+      "箸",
+      "靴",
+      "本",
+      "車",
+      "手紙",
+      "枚",
+      "傘",
+      "魚",
+      "この辞書の構成と使い方：はじめに"
+    ],
+    "path": "普通版/02 词语用法与搭配/35 小学館 数え方の辞典.zip",
+    "bytes": 1260948,
+    "sha256": "e9924722c24673e50a9c2547d6087127c6543c3955da4f31f917e090a4495ea9",
+    "drive": "https://drive.google.com/file/d/1pIklNEIqy4Z34feaoMyFEmRLdXqabSDo/view?usp=sharing",
+    "preview": "index.html#d35-1",
+    "ink": {
+      "path": "墨水屏版/02 词语用法与搭配/35 小学館 数え方の辞典.zip",
+      "bytes": 1261093,
+      "sha256": "c0c75e9cecbde6a52d11471572793633afe629fdea3fc08122f25449a71db4eb",
+      "drive": "https://drive.google.com/file/d/1DGAUQw88zVQxGRtT-Oei5Wz4mq3Z5CTE/view?usp=sharing",
+      "preview": "ink.html#d35-1"
+    }
+  },
+  {
+    "id": 36,
+    "title": "実用日本語表現辞典",
+    "format": "Yomitan",
+    "category": "词语用法与搭配",
     "words": [
       "見合わせる",
       "忖度",
@@ -216,38 +332,84 @@
       "失念",
       "ご了承ください"
     ],
-    "category": "词语用法与搭配",
-    "preview": "index.html#35-1",
-    "sha256": "0996342967d8aee30714edfe9ea02570dbadb109ae153b94fe453c0c6a436e66"
+    "path": "普通版/02 词语用法与搭配/36 実用日本語表現辞典.zip",
+    "bytes": 9168732,
+    "sha256": "d4bd4b37c49940bb94e80896b03499d0bf5c3a661fb69fe3d3e2a0898697d07e",
+    "drive": "https://drive.google.com/file/d/1IKyCj4p0BrUC5eFMPkmVixrda_mMqwZo/view?usp=sharing",
+    "preview": "index.html#d36-1",
+    "ink": {
+      "path": "墨水屏版/02 词语用法与搭配/36 実用日本語表現辞典.zip",
+      "bytes": 9169000,
+      "sha256": "d8cfbd79f702e860853003cbd182548049c10c7556a8318ed31963fff918aacb",
+      "drive": "https://drive.google.com/file/d/1-O65lcTAGR9sDzVOfhqQIRuKjPrW-Crd/view?usp=sharing",
+      "preview": "ink.html#d36-1"
+    }
   },
   {
     "id": 11,
-    "title": "小学館 数え方の辞典",
-    "path": "02 词语用法与搭配/11 小学館 数え方の辞典.zip",
-    "format": "MDX",
-    "bytes": 763254,
+    "title": "日本語 語感の辞典",
+    "format": "Yomitan",
+    "category": "近义辨析与语感",
     "words": [
-      "うさぎ",
-      "豆腐",
-      "箸",
-      "靴",
-      "本",
-      "車",
-      "手紙",
-      "枚",
-      "傘",
-      "魚"
+      "あなた",
+      "僕",
+      "私",
+      "美しい",
+      "愛",
+      "恋",
+      "頭",
+      "破滅",
+      "あかり",
+      "あがる"
     ],
-    "category": "词语用法与搭配",
-    "preview": "index.html#100-1",
-    "sha256": "98030f89c9adbf64f6b671b7c9de09fb348560353473f220882784b71f00c31b"
+    "path": "普通版/03 近义辨析与语感/11 日本語 語感の辞典.zip",
+    "bytes": 4744148,
+    "sha256": "d78558a5202324204061586f71e3630ce637a0cc9237de29c80880cb383bee15",
+    "drive": "https://drive.google.com/file/d/1TONsxwDV-uBOgusq0njdXEXn0t4lKtnm/view?usp=sharing",
+    "preview": "index.html#d11-1",
+    "ink": {
+      "path": "墨水屏版/03 近义辨析与语感/11 日本語 語感の辞典.zip",
+      "bytes": 4744417,
+      "sha256": "146dd8158a73e7a3c33da9451e6237b6248373df648fe1d13d919da14bfd8d2d",
+      "drive": "https://drive.google.com/file/d/14PfxplmlT0kAHvMLYkPUg-INTGGFU-Ni/view?usp=sharing",
+      "preview": "ink.html#d11-1"
+    }
   },
   {
     "id": 12,
-    "title": "使い方の分かる 類語例解辞典",
-    "path": "03 近义辨析与语感/12 使い方の分かる 類語例解辞典.zip",
+    "title": "ちがいがわかる 類語使い分け辞典",
     "format": "Yomitan",
-    "bytes": 3771145,
+    "category": "近义辨析与语感",
+    "words": [
+      "見立てる",
+      "望む",
+      "誤る",
+      "話す",
+      "うれしい",
+      "美しい",
+      "勇気",
+      "積む",
+      "食べる",
+      "強行"
+    ],
+    "path": "普通版/03 近义辨析与语感/12 ちがいがわかる 類語使い分け辞典.zip",
+    "bytes": 119753932,
+    "sha256": "62ff319386ba398c9f6c029879fee781e914beb9eb02b17b93d5f2bc41d5469c",
+    "drive": "https://drive.google.com/file/d/1i8wBzFjPT0x8SvMt8VU9GH31QOXIBLw1/view?usp=sharing",
+    "preview": "index.html#d12-1",
+    "ink": {
+      "path": "墨水屏版/03 近义辨析与语感/12 ちがいがわかる 類語使い分け辞典.zip",
+      "bytes": 119754272,
+      "sha256": "ff30399cdd10e742a93f9588600d4dd80e0d705ac89153239a0f8f09e9f44b29",
+      "drive": "https://drive.google.com/file/d/15hauJVtyY_HY-A8MarVcnaSELe19oN3A/view?usp=sharing",
+      "preview": "ink.html#d12-1"
+    }
+  },
+  {
+    "id": 13,
+    "title": "使い方の分かる 類語例解辞典",
+    "format": "Yomitan",
+    "category": "近义辨析与语感",
     "words": [
       "見る",
       "聞く",
@@ -260,82 +422,24 @@
       "歩く",
       "考える"
     ],
-    "category": "近义辨析与语感",
-    "preview": "index.html#18-1",
-    "sha256": "b4885307b02efcd40c9d515a92dcc840ef3f579a2c10188f4433a22c0e852a02"
+    "path": "普通版/03 近义辨析与语感/13 使い方の分かる 類語例解辞典.zip",
+    "bytes": 3776350,
+    "sha256": "ecb12a35250d30450cf036e9303b88a05681716b320769a721d71980bec26400",
+    "drive": "https://drive.google.com/file/d/1lCRi26v8_DkjWJYwd-ntB-Wkzq3akmtV/view?usp=sharing",
+    "preview": "index.html#d13-1",
+    "ink": {
+      "path": "墨水屏版/03 近义辨析与语感/13 使い方の分かる 類語例解辞典.zip",
+      "bytes": 3776654,
+      "sha256": "ef9a25ea1a17706ebb72e0d959e4b09b22969a8133975caf5afcae1d15f0209b",
+      "drive": "https://drive.google.com/file/d/1eDbJlqwhuOwFJi8Y6EQYKOEbqO8WMNO4/view?usp=sharing",
+      "preview": "ink.html#d13-1"
+    }
   },
   {
-    "id": 13,
-    "title": "ちがいがわかる 類語使い分け辞典",
-    "path": "03 近义辨析与语感/13 ちがいがわかる 類語使い分け辞典.zip",
-    "format": "Yomitan",
-    "bytes": 119753344,
-    "words": [
-      "見立てる",
-      "望む",
-      "誤る",
-      "やさしい",
-      "話す",
-      "うれしい",
-      "美しい",
-      "勇気",
-      "積む",
-      "食べる"
-    ],
-    "category": "近义辨析与语感",
-    "preview": "index.html#70-1",
-    "sha256": "337a2e97ae2d6181894b8762342f20b0e777a526f13cb63a5c71af18008bd296"
-  },
-  {
-    "id": 14,
-    "title": "日语类义词群辞典 双解版",
-    "path": "03 近义辨析与语感/14 日语类义词群辞典 双解版.zip",
-    "format": "MDX",
-    "bytes": 6706559,
-    "words": [
-      "わざと",
-      "見る",
-      "寂しい",
-      "変える",
-      "美しい",
-      "驚く",
-      "笑う",
-      "話す",
-      "雨",
-      "知る"
-    ],
-    "category": "近义辨析与语感",
-    "preview": "index.html#74-1",
-    "sha256": "577e586ad3319e27f7d83eba7530adf71403e9670e291ff19e0f96da97901e2a"
-  },
-  {
-    "id": 15,
-    "title": "日本語 語感の辞典",
-    "path": "03 近义辨析与语感/15 日本語 語感の辞典.zip",
-    "format": "Yomitan",
-    "bytes": 4971561,
-    "words": [
-      "さびしい",
-      "かわいい",
-      "あなた",
-      "僕",
-      "私",
-      "ふるさと",
-      "しみじみ",
-      "美しい",
-      "愛",
-      "恋"
-    ],
-    "category": "近义辨析与语感",
-    "preview": "index.html#72-1",
-    "sha256": "7a440dd5f9f32dd58f5da94e8e0c7066037bf335e90b7282ac581a143f4d853e"
-  },
-  {
-    "id": 16,
+    "id": 25,
     "title": "違いがわかる事典",
-    "path": "03 近义辨析与语感/16 違いがわかる事典.zip",
     "format": "Yomitan",
-    "bytes": 17158627,
+    "category": "近义辨析与语感",
     "words": [
       "制作",
       "以外",
@@ -348,60 +452,114 @@
       "十分",
       "追及"
     ],
-    "category": "近义辨析与语感",
-    "preview": "index.html#16-1",
-    "sha256": "bd386e4e1d114c46ab52cf189ec025bf2830a6558743d3f3a28e8a8b79e36c39"
+    "path": "普通版/03 近义辨析与语感/25 違いがわかる事典.zip",
+    "bytes": 15472780,
+    "sha256": "c230ebf28fab292363812346582e6dd63897af267a3b213159ac41e1dc5ed04c",
+    "drive": "https://drive.google.com/file/d/1cN-dfd8UosJmmENT7IijUk4oD1pa59HH/view?usp=sharing",
+    "preview": "index.html#d25-1",
+    "ink": {
+      "path": "墨水屏版/03 近义辨析与语感/25 違いがわかる事典.zip",
+      "bytes": 15473129,
+      "sha256": "e450625eb12d34751ea12c789f6535bd3b527af943b28bd1c0892e33f00c8845",
+      "drive": "https://drive.google.com/file/d/1FD7COOkIoy7MRud7PM8RlmcNncvN4qau/view?usp=sharing",
+      "preview": "ink.html#d25-1"
+    }
   },
   {
-    "id": 17,
-    "title": "研究社 日本語口語表現辞典 第2版",
-    "path": "04 口语、俗语与方言/17 研究社 日本語口語表現辞典 第2版.zip",
+    "id": 49,
+    "title": "日语类义词群辞典 双解版",
     "format": "Yomitan",
-    "bytes": 1546043,
+    "category": "近义辨析与语感",
+    "words": [
+      "わざと",
+      "見る",
+      "寂しい",
+      "変える",
+      "美しい",
+      "驚く",
+      "笑う",
+      "話す",
+      "雨",
+      "知る"
+    ],
+    "path": "普通版/03 近义辨析与语感/49 日语类义词群辞典 双解版.zip",
+    "bytes": 40142277,
+    "sha256": "5372629456052d82a3b4b91d754156336b976e2323dff402cdfd0634bafa40bf",
+    "drive": "https://drive.google.com/file/d/1NRCKd2dkzpSxHN_hGpxJCFx7JPCUtgf1/view?usp=sharing",
+    "preview": "index.html#d49-1",
+    "ink": {
+      "path": "墨水屏版/03 近义辨析与语感/49 日语类义词群辞典 双解版.zip",
+      "bytes": 40142351,
+      "sha256": "b3b0b959627a80044a0ef498089a666d7ba6bf6269bfdca26d6857e531f047b6",
+      "drive": "https://drive.google.com/file/d/16QfuM6WrwUUZdRYXGtZPx6zX6G2UiV6Y/view?usp=sharing",
+      "preview": "ink.html#d49-1"
+    }
+  },
+  {
+    "id": 19,
+    "title": "研究社 日本語口語表現辞典 第2版",
+    "format": "Yomitan",
+    "category": "口语、俗语与方言",
     "words": [
       "ぶっちゃけ",
       "ため口",
       "やばい",
       "まじ",
-      "さくら",
       "フリーター",
       "気にする",
-      "なるほど",
       "おねんね",
-      "まさか"
+      "ああ言えばこう言う",
+      "ああだこうだ",
+      "ああでもないこうでもない"
     ],
-    "category": "口语、俗语与方言",
-    "preview": "index.html#105-1",
-    "sha256": "1f4ffcaf27b8c44cabe4db8b3af96d4fe683554a2c8fe9c400254c4e93af3f94"
+    "path": "普通版/04 口语、俗语与方言/19 研究社 日本語口語表現辞典 第2版.zip",
+    "bytes": 1414112,
+    "sha256": "33dc41d14f9dadf282d1b5463351127f2cd023614e866774a7f2a514594f8455",
+    "drive": "https://drive.google.com/file/d/1Uh_0HIQES-HDUzB1Q6BhsEkEHdNS8vCC/view?usp=sharing",
+    "preview": "index.html#d19-1",
+    "ink": {
+      "path": "墨水屏版/04 口语、俗语与方言/19 研究社 日本語口語表現辞典 第2版.zip",
+      "bytes": 1414507,
+      "sha256": "45a724d2231a9139c47d1824c360a817fbdf0f48c0629da85c91eafe6aaa82f4",
+      "drive": "https://drive.google.com/file/d/1edPmh8iLP85yjJl8bbYWw8IlYxY3uqPr/view?usp=sharing",
+      "preview": "ink.html#d19-1"
+    }
   },
   {
-    "id": 18,
+    "id": 26,
     "title": "日本語俗語辞書",
-    "path": "04 口语、俗语与方言/18 日本語俗語辞書.zip",
     "format": "Yomitan",
-    "bytes": 3869500,
+    "category": "口语、俗语与方言",
     "words": [
       "ドタキャン",
       "サボる",
-      "やばい",
-      "うざい",
       "タメ口",
       "マジ",
       "ダサい",
       "イケメン",
       "リア充",
-      "ググる"
+      "ググる",
+      "激～",
+      "アイコラ"
     ],
-    "category": "口语、俗语与方言",
-    "preview": "index.html#32-1",
-    "sha256": "dae476b177435cb8777196a4e3ea7bd123274117b24d5625c4f82d89cd482e9c"
+    "path": "普通版/04 口语、俗语与方言/26 日本語俗語辞書.zip",
+    "bytes": 4079695,
+    "sha256": "39823cf08c7ab2ad7773d6376942de15d70248cc5fad2094b08fb70268d25033",
+    "drive": "https://drive.google.com/file/d/1TRtVkCEvW8jDXg1nN6AVqJBYw12a5EGL/view?usp=sharing",
+    "preview": "index.html#d26-1",
+    "ink": {
+      "path": "墨水屏版/04 口语、俗语与方言/26 日本語俗語辞書.zip",
+      "bytes": 4079999,
+      "sha256": "5ebe9f59bbe415ac0de95c448a36025fc9b9165284cd2970ae1c25144de115ad",
+      "drive": "https://drive.google.com/file/d/1WYY8hk-OgitbZljVu7eu1HLOPTgx6qe8/view?usp=sharing",
+      "preview": "ink.html#d26-1"
+    }
   },
   {
-    "id": 19,
+    "id": 27,
     "title": "全国方言辞典",
-    "path": "04 口语、俗语与方言/19 全国方言辞典.zip",
     "format": "Yomitan",
-    "bytes": 281296,
+    "category": "口语、俗语与方言",
     "words": [
       "なおす",
       "めっちゃ",
@@ -414,16 +572,24 @@
       "めんこい",
       "てぃだ"
     ],
-    "category": "口语、俗语与方言",
-    "preview": "index.html#30-1",
-    "sha256": "2cc33cb46ccbcf086eae766a679d686164b3ace17c25354da6b3394d7352607d"
+    "path": "普通版/04 口语、俗语与方言/27 全国方言辞典.zip",
+    "bytes": 286586,
+    "sha256": "79bc9d544350cf545e6829194e1f09ea2cb68482a078f1768b8d479295758661",
+    "drive": "https://drive.google.com/file/d/1XqMwnytXMiDX3rywBWCoPEZLxpmCFg28/view?usp=sharing",
+    "preview": "index.html#d27-1",
+    "ink": {
+      "path": "墨水屏版/04 口语、俗语与方言/27 全国方言辞典.zip",
+      "bytes": 286940,
+      "sha256": "4537a89b982140d15a96ca07741af54535cd42b37dcda7918cc7ca6a80ab5cc4",
+      "drive": "https://drive.google.com/file/d/1gEJ72Mz8hgwdo1DU6mPSu6gZLSNsa-h7/view?usp=sharing",
+      "preview": "ink.html#d27-1"
+    }
   },
   {
-    "id": 20,
+    "id": 18,
     "title": "擬音語・擬態語辞典",
-    "path": "05 拟声拟态/20 擬音語・擬態語辞典.zip",
     "format": "Yomitan",
-    "bytes": 385348,
+    "category": "拟声拟态",
     "words": [
       "どきどき",
       "しとしと",
@@ -436,16 +602,24 @@
       "こっそり",
       "がっかり"
     ],
-    "category": "拟声拟态",
-    "preview": "index.html#25-1",
-    "sha256": "11450cf127636b093576167c984ff6b2f86f4adfa13c366ec9a8eb5d0a411676"
+    "path": "普通版/05 拟声拟态/18 擬音語・擬態語辞典.zip",
+    "bytes": 372689,
+    "sha256": "17b150019a14f162394ccbd8039c4b8a56cae6b504dc91733a69ef64e4fac269",
+    "drive": "https://drive.google.com/file/d/1q_ZKZgJkD-RlEPLZ3PXFLuR4w5ZA6vQP/view?usp=sharing",
+    "preview": "index.html#d18-1",
+    "ink": {
+      "path": "墨水屏版/05 拟声拟态/18 擬音語・擬態語辞典.zip",
+      "bytes": 373074,
+      "sha256": "e48e59d3e70fe24ecda0e096515332c1aa1587cc1b6b2ee33b96f8cae9d0f47d",
+      "drive": "https://drive.google.com/file/d/1FoiV0mtl6yurtanb8f6IIn1K3-EjRAx_/view?usp=sharing",
+      "preview": "ink.html#d18-1"
+    }
   },
   {
-    "id": 21,
+    "id": 39,
     "title": "新日汉拟声拟态词词典 第2版",
-    "path": "05 拟声拟态/21 新日汉拟声拟态词词典 第2版.zip",
     "format": "Yomitan",
-    "bytes": 698946,
+    "category": "拟声拟态",
     "words": [
       "どきどき",
       "しとしと",
@@ -458,126 +632,24 @@
       "ふわふわ",
       "ひそひそ"
     ],
-    "category": "拟声拟态",
-    "preview": "index.html#83-1",
-    "sha256": "e1c26e75e75c8196899827d0a581eee4edb53d0e2b4332efdd44cf2365de1436"
+    "path": "普通版/05 拟声拟态/39 新日汉拟声拟态词词典 第2版.zip",
+    "bytes": 693451,
+    "sha256": "d0d2d7e75eed7fbc758cd91dbfdfdf12556d50cf8409fdcf8835c5aa8c1a4ff8",
+    "drive": "https://drive.google.com/file/d/1a-KIaQSn_76hAbuC-7zbC5LSLOE4Ftwe/view?usp=sharing",
+    "preview": "index.html#d39-1",
+    "ink": {
+      "path": "墨水屏版/05 拟声拟态/39 新日汉拟声拟态词词典 第2版.zip",
+      "bytes": 693643,
+      "sha256": "bda39d7ac1f43e459ede000abf268cf367324b9329f42c4232747182f26ba419",
+      "drive": "https://drive.google.com/file/d/19NkLmB87d-20ai2opXGl3cjdEai7CXmh/view?usp=sharing",
+      "preview": "ink.html#d39-1"
+    }
   },
   {
-    "id": 22,
-    "title": "学研 用例でわかる慣用句辞典",
-    "path": "06 惯用句、谚语与四字熟语/22 学研 用例でわかる慣用句辞典.zip",
-    "format": "Yomitan",
-    "bytes": 466230,
-    "words": [
-      "猫の手も借りたい",
-      "顔が利く",
-      "腹を割る",
-      "一巻の終わり",
-      "油を売る",
-      "腕を磨く",
-      "首を長くする",
-      "口が堅い",
-      "気が利く",
-      "手を焼く"
-    ],
-    "category": "惯用句、谚语与四字熟语",
-    "preview": "index.html#80-1",
-    "sha256": "ce2d1a489b7b223becc4079227d27e029bf418523dc1946a89e0eb97eea46ec6"
-  },
-  {
-    "id": 23,
-    "title": "絵でわかる慣用句",
-    "path": "06 惯用句、谚语与四字熟语/23 絵でわかる慣用句.zip",
-    "format": "Yomitan",
-    "bytes": 560281788,
-    "words": [
-      "猫の手も借りたい",
-      "顔が広い",
-      "口が軽い",
-      "肩を落とす",
-      "手を焼く",
-      "首を長くする",
-      "足を洗う",
-      "油を売る",
-      "目から鱗が落ちる",
-      "馬が合う"
-    ],
-    "category": "惯用句、谚语与四字熟语",
-    "preview": "index.html#20-1",
-    "sha256": "ad290a9fcc4fe8cf91e34d508265162a4464178666f66a57200dabc23bc4dc51"
-  },
-  {
-    "id": 24,
-    "title": "明鏡ことわざ成句使い方辞典",
-    "path": "06 惯用句、谚语与四字熟语/24 明鏡ことわざ成句使い方辞典.zip",
-    "format": "Yomitan",
-    "bytes": 1253664,
-    "words": [
-      "猫に小判",
-      "雨降って地固まる",
-      "蛇足",
-      "漁夫の利",
-      "情けは人のためならず",
-      "棚から牡丹餅",
-      "急がば回れ",
-      "猿も木から落ちる",
-      "七転び八起き",
-      "井の中の蛙大海を知らず"
-    ],
-    "category": "惯用句、谚语与四字熟语",
-    "preview": "index.html#21-1",
-    "sha256": "e0c845534e38fbbe6291d6d039b52a82571e37fe4fef3eaa014e656e1999a5f9"
-  },
-  {
-    "id": 25,
-    "title": "学研 用例でわかる故事ことわざ辞典",
-    "path": "06 惯用句、谚语与四字熟语/25 学研 用例でわかる故事ことわざ辞典.zip",
-    "format": "Yomitan",
-    "bytes": 1325357,
-    "words": [
-      "雨降って地固まる",
-      "蛇足",
-      "漁夫の利",
-      "猫に小判",
-      "敷居が高い",
-      "情けは人のためならず",
-      "馬の耳に念仏",
-      "井の中の蛙大海を知らず",
-      "急がば回れ",
-      "石の上にも三年"
-    ],
-    "category": "惯用句、谚语与四字熟语",
-    "preview": "index.html#81-1",
-    "sha256": "6ca2702c8d748338c4119d073a529df79c8b9e205bd1b4705c6dcd6513aa9371"
-  },
-  {
-    "id": 26,
-    "title": "新明解四字熟語辞典",
-    "path": "06 惯用句、谚语与四字熟语/26 新明解四字熟語辞典.zip",
-    "format": "Yomitan",
-    "bytes": 574081,
-    "words": [
-      "一期一会",
-      "臥薪嘗胆",
-      "付和雷同",
-      "温故知新",
-      "自業自得",
-      "試行錯誤",
-      "四面楚歌",
-      "因果応報",
-      "以心伝心",
-      "晴耕雨読"
-    ],
-    "category": "惯用句、谚语与四字熟语",
-    "preview": "index.html#19-1",
-    "sha256": "44c77ff1c942b36dbc98860e0c2d3926ebf8192c38dc6e51bb515a3e1aae65b1"
-  },
-  {
-    "id": 27,
+    "id": 1,
     "title": "学研 用例でわかる四字熟語辞典",
-    "path": "06 惯用句、谚语与四字熟语/27 学研 用例でわかる四字熟語辞典.zip",
     "format": "Yomitan",
-    "bytes": 2182262,
+    "category": "惯用句、谚语与四字熟语",
     "words": [
       "一石二鳥",
       "全力投球",
@@ -590,38 +662,174 @@
       "一挙両得",
       "一衣帯水"
     ],
+    "path": "普通版/06 惯用句、谚语与四字熟语/01 学研 用例でわかる四字熟語辞典.zip",
+    "bytes": 2096785,
+    "sha256": "0f1aaef162d824674e62f0e8787eae600db40f62062a2449e88e1975381a69a5",
+    "drive": "https://drive.google.com/file/d/1rEGE9TKWwvIRPw2HEh-9hGLa6YPy_0C7/view?usp=sharing",
+    "preview": "index.html#d01-1",
+    "ink": {
+      "path": "墨水屏版/06 惯用句、谚语与四字熟语/01 学研 用例でわかる四字熟語辞典.zip",
+      "bytes": 2097013,
+      "sha256": "4e5fe1ac543214280e693794e53859c1e49c8c993587a16415c2851080339b45",
+      "drive": "https://drive.google.com/file/d/1ImVR_x3GwkCnd2g8jur3GkqDtRNOGEur/view?usp=sharing",
+      "preview": "ink.html#d01-1"
+    }
+  },
+  {
+    "id": 2,
+    "title": "新明解四字熟語辞典",
+    "format": "Yomitan",
     "category": "惯用句、谚语与四字熟语",
-    "preview": "index.html#79-1",
-    "sha256": "fed7ff156c6380d91f2ec0c018ee493d34369f142b1fbba7f861dac49193dab5"
-  },
-  {
-    "id": 28,
-    "title": "小学館 日本大百科全書（ニッポニカ）",
-    "path": "07 百科与网络文化/28 小学館 日本大百科全書（ニッポニカ）.zip",
-    "format": "Yomitan",
-    "bytes": 413544159,
     "words": [
-      "紫式部",
-      "富士山",
-      "台風",
-      "夏目漱石",
-      "浮世絵",
-      "俳句",
-      "オーロラ",
-      "月食",
-      "光合成",
-      "源氏物語"
+      "一期一会",
+      "臥薪嘗胆",
+      "付和雷同",
+      "温故知新",
+      "自業自得",
+      "試行錯誤",
+      "四面楚歌",
+      "因果応報",
+      "以心伝心",
+      "晴耕雨読"
     ],
-    "category": "百科与网络文化",
-    "preview": "index.html#29-1",
-    "sha256": "de04c410abc5d3e867fc0260b34599d2379543dacda22b96d0a7fa66e523e579"
+    "path": "普通版/06 惯用句、谚语与四字熟语/02 新明解四字熟語辞典.zip",
+    "bytes": 581537,
+    "sha256": "5d0086744ee36aa525b08a8cea5d21607842580dc41e519db72e815ae1ed5271",
+    "drive": "https://drive.google.com/file/d/1u5enH35LLI-oIeJKIAjPkzG-ePi_9Ni_/view?usp=sharing",
+    "preview": "index.html#d02-1",
+    "ink": {
+      "path": "墨水屏版/06 惯用句、谚语与四字熟语/02 新明解四字熟語辞典.zip",
+      "bytes": 581924,
+      "sha256": "95600dd87776b8d1e809be058275165afc1b9915bc27cefb51569be0bdf16888",
+      "drive": "https://drive.google.com/file/d/1D38qRC57e30gt5ioGnQcbzWTubsoNah4/view?usp=sharing",
+      "preview": "ink.html#d02-1"
+    }
   },
   {
-    "id": 29,
-    "title": "Pixiv Light",
-    "path": "07 百科与网络文化/29 Pixiv Light.zip",
+    "id": 3,
+    "title": "明鏡ことわざ成句使い方辞典",
     "format": "Yomitan",
-    "bytes": 55516266,
+    "category": "惯用句、谚语与四字熟语",
+    "words": [
+      "猫に小判",
+      "雨降って地固まる",
+      "蛇足",
+      "漁夫の利",
+      "情けは人のためならず",
+      "棚から牡丹餅",
+      "急がば回れ",
+      "猿も木から落ちる",
+      "七転び八起き",
+      "井の中の蛙大海を知らず"
+    ],
+    "path": "普通版/06 惯用句、谚语与四字熟语/03 明鏡ことわざ成句使い方辞典.zip",
+    "bytes": 1206327,
+    "sha256": "ec86b6a766beecb726ff24314bd56b636b8444c8514d032b3e6e7844123a7e9a",
+    "drive": "https://drive.google.com/file/d/1bbzHmavCpH2Jleh4lUUuVQPazLDJ9HoG/view?usp=sharing",
+    "preview": "index.html#d03-1",
+    "ink": {
+      "path": "墨水屏版/06 惯用句、谚语与四字熟语/03 明鏡ことわざ成句使い方辞典.zip",
+      "bytes": 1206716,
+      "sha256": "b62e025e81867a9987c6ff630fa509ade2e4bf43d3ade252787e91dcb1d0595c",
+      "drive": "https://drive.google.com/file/d/1pqj_gyU7mRSR9videC8JoUJMHibZXIIQ/view?usp=sharing",
+      "preview": "ink.html#d03-1"
+    }
+  },
+  {
+    "id": 4,
+    "title": "学研 用例でわかる故事ことわざ辞典",
+    "format": "Yomitan",
+    "category": "惯用句、谚语与四字熟语",
+    "words": [
+      "雨降って地固まる",
+      "蛇足",
+      "漁夫の利",
+      "猫に小判",
+      "敷居が高い",
+      "情けは人のためならず",
+      "馬の耳に念仏",
+      "井の中の蛙大海を知らず",
+      "急がば回れ",
+      "石の上にも三年"
+    ],
+    "path": "普通版/06 惯用句、谚语与四字熟语/04 学研 用例でわかる故事ことわざ辞典.zip",
+    "bytes": 1297167,
+    "sha256": "c9df1a212c314a86a01b5c3c365ad70b7075d1345c20dae381e40904613e8d7a",
+    "drive": "https://drive.google.com/file/d/1y8DffKy6aFXxx7q3_HjrZKOONwxk1eau/view?usp=sharing",
+    "preview": "index.html#d04-1",
+    "ink": {
+      "path": "墨水屏版/06 惯用句、谚语与四字熟语/04 学研 用例でわかる故事ことわざ辞典.zip",
+      "bytes": 1297469,
+      "sha256": "72e18f00b96fe687f8553d456c4c5aec37eb511f0650214d3b923232ed273250",
+      "drive": "https://drive.google.com/file/d/1ajmbb0og4C-FpOYTGzckmjQyUZRnqJHD/view?usp=sharing",
+      "preview": "ink.html#d04-1"
+    }
+  },
+  {
+    "id": 20,
+    "title": "学研 用例でわかる慣用句辞典",
+    "format": "Yomitan",
+    "category": "惯用句、谚语与四字熟语",
+    "words": [
+      "猫の手も借りたい",
+      "顔が利く",
+      "腹を割る",
+      "一巻の終わり",
+      "油を売る",
+      "腕を磨く",
+      "首を長くする",
+      "口が堅い",
+      "気が利く",
+      "手を焼く"
+    ],
+    "path": "普通版/06 惯用句、谚语与四字熟语/20 学研 用例でわかる慣用句辞典.zip",
+    "bytes": 444586,
+    "sha256": "5d02d12f8e2086971acb72f11103ac6e0d5350aa100193eb70d056620c71fb46",
+    "drive": "https://drive.google.com/file/d/1dgJ-9-wpw__nWix-S4Ykpy-fwmSRKKQd/view?usp=sharing",
+    "preview": "index.html#d20-1",
+    "ink": {
+      "path": "墨水屏版/06 惯用句、谚语与四字熟语/20 学研 用例でわかる慣用句辞典.zip",
+      "bytes": 444903,
+      "sha256": "ac4c35800060758753fc0bd965fd7acb159892305c31a1afc0a7a3bf361d1c10",
+      "drive": "https://drive.google.com/file/d/1YJirOwfnjEWpd_AbnYGeplGX-N7ru-Jl/view?usp=sharing",
+      "preview": "ink.html#d20-1"
+    }
+  },
+  {
+    "id": 21,
+    "title": "絵でわかる慣用句",
+    "format": "Yomitan",
+    "category": "惯用句、谚语与四字熟语",
+    "words": [
+      "猫の手も借りたい",
+      "顔が広い",
+      "口が軽い",
+      "肩を落とす",
+      "手を焼く",
+      "首を長くする",
+      "足を洗う",
+      "油を売る",
+      "目から鱗が落ちる",
+      "馬が合う"
+    ],
+    "path": "普通版/06 惯用句、谚语与四字熟语/21 絵でわかる慣用句.zip",
+    "bytes": 560281612,
+    "sha256": "1bcdfd9ea50dd1c0577341edb89e4c7342dcb8df36faa8ecc1763ce8ce739adf",
+    "drive": "https://drive.google.com/file/d/1I4dyk7tUgImNtqx2rukBY5YUVcLlouc7/view?usp=sharing",
+    "preview": "index.html#d21-1",
+    "ink": {
+      "path": "墨水屏版/06 惯用句、谚语与四字熟语/21 絵でわかる慣用句.zip",
+      "bytes": 560282042,
+      "sha256": "9dc5e3f32fcce1cfcbbaa080035c85608fc9f78857209750169f3095b545a850",
+      "drive": "https://drive.google.com/file/d/1121FxzkpD-nPQHRWACqcV4VGQg12OR0g/view?usp=sharing",
+      "preview": "ink.html#d21-1"
+    }
+  },
+  {
+    "id": 37,
+    "title": "Pixiv Light",
+    "format": "Yomitan",
+    "category": "百科与网络文化",
     "words": [
       "ツンデレ",
       "初音ミク",
@@ -634,82 +842,100 @@
       "フラグ",
       "幼馴染"
     ],
-    "category": "百科与网络文化",
-    "preview": "index.html#28-1",
-    "sha256": "7335848c09b62c4cb691f2a92c223e0d7f1f6f31bf3d4de77f0f18be428661f9"
+    "path": "普通版/07 百科与网络文化/37 Pixiv Light.zip",
+    "bytes": 55527583,
+    "sha256": "a78ef28517c75bafc55cfaada00aabaf66783236f4ad5e1f116d39f3eb38f799",
+    "drive": "https://drive.google.com/file/d/1WZ7TE-6WQ7bVAwKjfNu0fLKWP3XS8RNq/view?usp=sharing",
+    "preview": "index.html#d37-1",
+    "ink": {
+      "path": "墨水屏版/07 百科与网络文化/37 Pixiv Light.zip",
+      "bytes": 55528007,
+      "sha256": "004eb03321222cfbb97c7b021f74bb198c8feb6091cbbe655dd60e10709db257",
+      "drive": "https://drive.google.com/file/d/1lTKTvwr8LOcsTFSK0xKNIOaTAh3anpUE/view?usp=sharing",
+      "preview": "ink.html#d37-1"
+    }
   },
   {
-    "id": 30,
-    "title": "明鏡国語辞典 第3版",
-    "path": "08 日常词义与用例/30 明鏡国語辞典 第3版.zip",
+    "id": 38,
+    "title": "小学館 日本大百科全書（ニッポニカ）",
     "format": "Yomitan",
-    "bytes": 26891037,
+    "category": "百科与网络文化",
+    "words": [
+      "紫式部",
+      "富士山",
+      "台風",
+      "夏目漱石",
+      "浮世絵",
+      "俳句",
+      "オーロラ",
+      "月食",
+      "光合成",
+      "源氏物語"
+    ],
+    "path": "普通版/07 百科与网络文化/38 小学館 日本大百科全書（ニッポニカ）.zip",
+    "bytes": 405824813,
+    "sha256": "549a15969094aab529b8f7f905bf9ec5eb6d65916cb313bd4e3751ba7b8c26aa",
+    "drive": "https://drive.google.com/file/d/1MjCoNF7MuATaVY83yq1FsO7x4G0-LjPY/view?usp=sharing",
+    "preview": "index.html#d38-1",
+    "ink": {
+      "path": "墨水屏版/07 百科与网络文化/38 小学館 日本大百科全書（ニッポニカ）.zip",
+      "bytes": 405825127,
+      "sha256": "4432258cc8f86729288040aea94f5c95e330651f4e4a7bfec16e5313ba201158",
+      "drive": "https://drive.google.com/file/d/1Ka-GUyABUe9JWJ_lBWNzJlq9G_kTRDo3/view?usp=sharing",
+      "preview": "ink.html#d38-1"
+    }
+  },
+  {
+    "id": 10,
+    "title": "明鏡国語辞典 第3版",
+    "format": "Yomitan",
+    "category": "日常词义与用例",
     "words": [
       "全然",
       "姑息",
       "失笑",
       "檄を飛ばす",
       "煮詰まる",
-      "あいまい",
       "潮時",
       "敷居が高い",
       "とんでもない",
-      "確信犯"
+      "確信犯",
+      "切る"
     ],
-    "category": "日常词义与用例",
-    "preview": "index.html#46-1",
-    "sha256": "7d9024523a5bb7d9f8b31942fdbde63f3f4b995fe0fdcf5ce08316713978f4cc"
+    "path": "普通版/08 日常词义与用例/10 明鏡国語辞典 第3版（无振假名）.zip",
+    "bytes": 18517363,
+    "sha256": "f69e46d9d66bc5e31a8c926e5971446890180a8744fc4e28c5f39aea7aa8f3ca",
+    "drive": "https://drive.google.com/file/d/1a2VQrq4E040WMSkj9SsWKtbtFAOB8-tU/view?usp=sharing",
+    "preview": "index.html#d10-1",
+    "ink": {
+      "path": "墨水屏版/08 日常词义与用例/10 明鏡国語辞典 第3版（无振假名）.zip",
+      "bytes": 18517629,
+      "sha256": "891d8d390eab99ff4a5a79d5e9d383246a03502f92b43f64fe61d35e2a9bdd6c",
+      "drive": "https://drive.google.com/file/d/1hJdG3sb3A-6dOguj1pj93DC82ir33lLq/view?usp=sharing",
+      "preview": "ink.html#d10-1"
+    },
+    "withFurigana": {
+      "standard": {
+        "path": "普通版/08 日常词义与用例/10b 明鏡国語辞典 第3版.zip",
+        "bytes": 23438328,
+        "sha256": "d4ebc100dcf277127f0132f77a9047784ef79ec65aaa66252428d9076a26fddf",
+        "drive": "https://drive.google.com/file/d/1SBJ_98hqaltxJKfUfkHctUdk1tZFr0jz/view?usp=sharing",
+        "preview": "index.html#d10b-1"
+      },
+      "ink": {
+        "path": "墨水屏版/08 日常词义与用例/10b 明鏡国語辞典 第3版.zip",
+        "bytes": 23438594,
+        "sha256": "50649242ec927f9b3e13c42d5f62bba085884b34456dba2d659b6a982fb8c4ca",
+        "drive": "https://drive.google.com/file/d/1Er1nVcem5RiHEJCE6Htclqc82q0nFSop/view?usp=sharing",
+        "preview": "ink.html#d10b-1"
+      }
+    }
   },
   {
-    "id": 31,
-    "title": "三省堂国語辞典 第8版",
-    "path": "08 日常词义与用例/31 三省堂国語辞典 第8版.zip",
-    "format": "Yomitan",
-    "bytes": 29802576,
-    "words": [
-      "がち",
-      "やばい",
-      "すごい",
-      "うざい",
-      "飲む",
-      "アプリ",
-      "推し",
-      "エモい",
-      "普通",
-      "微妙"
-    ],
-    "category": "日常词义与用例",
-    "preview": "index.html#38-1",
-    "sha256": "f2ab2824d0f531fd873b52eb295dc32051c3e5ba96b611e615a97e2888ac7967"
-  },
-  {
-    "id": 32,
-    "title": "現代国語例解辞典 第5版",
-    "path": "08 日常词义与用例/32 現代国語例解辞典 第5版.zip",
-    "format": "Yomitan",
-    "bytes": 22961397,
-    "words": [
-      "ことさら",
-      "気づく",
-      "なおす",
-      "早い",
-      "聞く",
-      "折れる",
-      "走る",
-      "見える",
-      "頼む",
-      "冷たい"
-    ],
-    "category": "日常词义与用例",
-    "preview": "index.html#47-1",
-    "sha256": "c0f41d78e1ad2b3aad2dc0a9ddee19232c584db82d42828ceb0f67cf3d2f089f"
-  },
-  {
-    "id": 33,
+    "id": 22,
     "title": "新明解国語辞典 第8版",
-    "path": "08 日常词义与用例/33 新明解国語辞典 第8版.zip",
     "format": "Yomitan",
-    "bytes": 9674059,
+    "category": "日常词义与用例",
     "words": [
       "恋愛",
       "動物園",
@@ -722,60 +948,114 @@
       "自由",
       "努力"
     ],
-    "category": "日常词义与用例",
-    "preview": "index.html#43-1",
-    "sha256": "81d119fe57e9d041e4f9df69ef251a31adc1be2bc520ca5a4db51bb383ffd14b"
+    "path": "普通版/08 日常词义与用例/22 新明解国語辞典 第8版.zip",
+    "bytes": 9408809,
+    "sha256": "2d0960c6144e995cc9456b9c77f6ba0b22659d3499fb0fea4942636ec9c3b233",
+    "drive": "https://drive.google.com/file/d/1MlB4_N6N-m74MdzIFQ9NtPXbIuUND2hI/view?usp=sharing",
+    "preview": "index.html#d22-1",
+    "ink": {
+      "path": "墨水屏版/08 日常词义与用例/22 新明解国語辞典 第8版.zip",
+      "bytes": 9409243,
+      "sha256": "8fded18d74cd04c65435e6a8d0186d07911904f4635eca35b20cb50b9303f8fc",
+      "drive": "https://drive.google.com/file/d/1Wug22cFRmv1OqUQ2CEQAAJ1nTizzgr63/view?usp=sharing",
+      "preview": "ink.html#d22-1"
+    }
   },
   {
-    "id": 34,
-    "title": "小学館 例解学習国語辞典 第12版",
-    "path": "08 日常词义与用例/34 小学館 例解学習国語辞典 第12版.zip",
+    "id": 23,
+    "title": "現代国語例解辞典 第5版",
     "format": "Yomitan",
-    "bytes": 48857593,
+    "category": "日常词义与用例",
     "words": [
-      "まだしも",
+      "気づく",
+      "早い",
+      "聞く",
+      "折れる",
+      "走る",
+      "見える",
+      "頼む",
+      "冷たい",
+      "結構",
+      "丁"
+    ],
+    "path": "普通版/08 日常词义与用例/23 現代国語例解辞典 第5版.zip",
+    "bytes": 22476622,
+    "sha256": "abfb3910abdbe8376a97c049f98e5e56e6f0012dbd31e8d15aca478adbd98196",
+    "drive": "https://drive.google.com/file/d/17ZB_4ZVZ90W3GBusJxo8MMrUJYjuQaQk/view?usp=sharing",
+    "preview": "index.html#d23-1",
+    "ink": {
+      "path": "墨水屏版/08 日常词义与用例/23 現代国語例解辞典 第5版.zip",
+      "bytes": 22477030,
+      "sha256": "cc98da01e68ed7ce39147f13a88701a3468374223c995786d8f219f810662d48",
+      "drive": "https://drive.google.com/file/d/1P-ZpcJteNWBLh6_MUgNNlZED9sZbm_vk/view?usp=sharing",
+      "preview": "ink.html#d23-1"
+    }
+  },
+  {
+    "id": 24,
+    "title": "三省堂国語辞典 第8版",
+    "format": "Yomitan",
+    "category": "日常词义与用例",
+    "words": [
+      "がち",
+      "やばい",
+      "うざい",
+      "飲む",
+      "アプリ",
+      "推し",
+      "エモい",
+      "普通",
+      "微妙",
+      "結構"
+    ],
+    "path": "普通版/08 日常词义与用例/24 三省堂国語辞典 第8版.zip",
+    "bytes": 28755994,
+    "sha256": "d355232c838e93f7fc1306e8ef0f125c0a2d08e81c8f8deb350a4eccf82731ba",
+    "drive": "https://drive.google.com/file/d/1v72q_-4SBVgIr4cKbR69OCC8EzPf5rMD/view?usp=sharing",
+    "preview": "index.html#d24-1",
+    "ink": {
+      "path": "墨水屏版/08 日常词义与用例/24 三省堂国語辞典 第8版.zip",
+      "bytes": 28756374,
+      "sha256": "bde591238a05bba0c25ff49d99e3b413107fa53d475b99edfccc68700e2c01a0",
+      "drive": "https://drive.google.com/file/d/19GbapcV6hgZxolyskLzQN6Olupgpl2Kj/view?usp=sharing",
+      "preview": "ink.html#d24-1"
+    }
+  },
+  {
+    "id": 31,
+    "title": "小学館 例解学習国語辞典 第12版",
+    "format": "Yomitan",
+    "category": "日常词义与用例",
+    "words": [
       "似る",
       "見る",
       "育てる",
-      "おもむろに",
       "学ぶ",
       "走る",
       "遊ぶ",
       "友達",
-      "ことさら"
+      "ボンゴ",
+      "まさか",
+      "手"
     ],
-    "category": "日常词义与用例",
-    "preview": "index.html#41-1",
-    "sha256": "5c1549886fc6afb45d6299ad2ca5413e3881d60a770d1e5c3a3d117b44f88153"
+    "path": "普通版/08 日常词义与用例/31 小学館 例解学習国語辞典 第12版.zip",
+    "bytes": 47957136,
+    "sha256": "1e0eb8dcbbe1a73352da4b3af481cfcca29d97f503fd526349afd9448cb7806d",
+    "drive": "https://drive.google.com/file/d/10XNgY4-d1eCqJPUBW2WMAGUEvZ0GD6a3/view?usp=sharing",
+    "preview": "index.html#d31-1",
+    "ink": {
+      "path": "墨水屏版/08 日常词义与用例/31 小学館 例解学習国語辞典 第12版.zip",
+      "bytes": 47957355,
+      "sha256": "0206e48aa8050a7f18fc5422829db490fe35ca01833827c3a9a85a4aeff2a5db",
+      "drive": "https://drive.google.com/file/d/1n8oM2wCVA8xuN4e3tSusOmCv-ifJskXc/view?usp=sharing",
+      "preview": "ink.html#d31-1"
+    }
   },
   {
-    "id": 35,
-    "title": "大辞泉 第2版",
-    "path": "09 词义详查与词源/35 大辞泉 第2版.zip",
-    "format": "Yomitan",
-    "bytes": 1290820992,
-    "words": [
-      "雪",
-      "愛",
-      "鼻白む",
-      "気配",
-      "月夜",
-      "見当",
-      "明日",
-      "大丈夫",
-      "手紙",
-      "紅葉"
-    ],
-    "category": "词义详查与词源",
-    "preview": "index.html#40-1",
-    "sha256": "1729c5f4b99ca454e6d47d6480b785d720c014469d27be09353bdc7b699459a2"
-  },
-  {
-    "id": 36,
+    "id": 28,
     "title": "大辞林 第4版",
-    "path": "09 词义详查与词源/36 大辞林 第4版.zip",
     "format": "Yomitan",
-    "bytes": 152136374,
+    "category": "词义详查与词源",
     "words": [
       "切ない",
       "花見",
@@ -788,18 +1068,55 @@
       "青空",
       "風鈴"
     ],
-    "category": "词义详查与词源",
-    "preview": "index.html#39-1",
-    "sha256": "33a8d7a7b14fd608b694f436e972e28c42a168367175f005778e7edab32e449a"
+    "path": "普通版/09 词义详查与词源/28 大辞林 第4版.zip",
+    "bytes": 144060170,
+    "sha256": "5a4b2ca9acf7f30f3d953431c791d138566e736b3bdc84dd54197144862b4a19",
+    "drive": "https://drive.google.com/file/d/1LYV3ClEQp7U3DALXhz52oa8Vs37D6yEg/view?usp=sharing",
+    "preview": "index.html#d28-1",
+    "ink": {
+      "path": "墨水屏版/09 词义详查与词源/28 大辞林 第4版.zip",
+      "bytes": 144060230,
+      "sha256": "1f8974904b461af87702c7c7d50f008ebf0af0e9c4a00cfbc7f27f831ba5aed0",
+      "drive": "https://drive.google.com/file/d/1A-_oiWEPGHBUh3WAkXG7Hh1cWt6jOC5g/view?usp=sharing",
+      "preview": "ink.html#d28-1"
+    }
   },
   {
-    "id": 37,
-    "title": "広辞苑 第7版",
-    "path": "09 词义详查与词源/37 広辞苑 第7版.zip",
+    "id": 29,
+    "title": "大辞泉 第2版",
     "format": "Yomitan",
-    "bytes": 203714620,
+    "category": "词义详查与词源",
     "words": [
-      "かげろう",
+      "雪",
+      "愛",
+      "鼻白む",
+      "気配",
+      "月夜",
+      "見当",
+      "明日",
+      "大丈夫",
+      "手紙",
+      "紅葉"
+    ],
+    "path": "普通版/09 词义详查与词源/29 大辞泉 第2版.zip",
+    "bytes": 1266873820,
+    "sha256": "dab92f248c9d64129be256c012bb430facdda7e78ad15ec07f9b29bdc338b885",
+    "drive": "https://drive.google.com/file/d/1yE4TOxztVKRokqqINoLZjlKFq9ajrwvL/view?usp=sharing",
+    "preview": "index.html#d29-1",
+    "ink": {
+      "path": "墨水屏版/09 词义详查与词源/29 大辞泉 第2版.zip",
+      "bytes": 1266874151,
+      "sha256": "647de487daf6a6bdab5c35268cc05535da3a225635abbcc91d1f8dc071ca461b",
+      "drive": "https://drive.google.com/file/d/1ON4KGlOArhPDC5NShqgPQ2KGHlbxG76W/view?usp=sharing",
+      "preview": "ink.html#d29-1"
+    }
+  },
+  {
+    "id": 30,
+    "title": "広辞苑 第7版",
+    "format": "Yomitan",
+    "category": "词义详查与词源",
+    "words": [
       "朧月",
       "風雅",
       "蛍",
@@ -808,18 +1125,27 @@
       "俳句",
       "紫陽花",
       "いみじ",
-      "小春日和"
+      "小春日和",
+      "名代"
     ],
-    "category": "词义详查与词源",
-    "preview": "index.html#42-1",
-    "sha256": "d40081a2457ee83cee44352e84d458684198e3e924ecc6b39ea3bdf7ed2230cb"
+    "path": "普通版/09 词义详查与词源/30 広辞苑 第7版.zip",
+    "bytes": 202555477,
+    "sha256": "72867b1d361f1e2d2a304085765d6bb076e386fb6d388180e47ca302974f8751",
+    "drive": "https://drive.google.com/file/d/1NNyCEt3pJpUyq9A33B6j3gxMQafw-sMY/view?usp=sharing",
+    "preview": "index.html#d30-1",
+    "ink": {
+      "path": "墨水屏版/09 词义详查与词源/30 広辞苑 第7版.zip",
+      "bytes": 202555868,
+      "sha256": "0eebe7ef59d6d27125337accc326fb09834409ba80ed51d84c61bf6ddd1b483e",
+      "drive": "https://drive.google.com/file/d/1oigJF1RoMMBpyT3ilDNL2FwejXXSjamR/view?usp=sharing",
+      "preview": "ink.html#d30-1"
+    }
   },
   {
-    "id": 38,
+    "id": 32,
     "title": "日本国語大辞典 第2版",
-    "path": "09 词义详查与词源/38 日本国語大辞典 第2版.zip",
     "format": "Yomitan",
-    "bytes": 822882677,
+    "category": "词义详查与词源",
     "words": [
       "曖昧",
       "ことさら",
@@ -832,16 +1158,24 @@
       "忖度",
       "いみじ"
     ],
-    "category": "词义详查与词源",
-    "preview": "index.html#1-1",
-    "sha256": "84f6a7ad5b340090d70ede002aa72673c290f8923bf8123b12f6ee01ad4a53b3"
+    "path": "普通版/09 词义详查与词源/32 日本国語大辞典 第2版.zip",
+    "bytes": 805029842,
+    "sha256": "b96614574b1653118b2c605324b2f17494b363b029837191fe1e8a6269e71475",
+    "drive": "https://drive.google.com/file/d/1PuZSO5LAu7etiThWQrCsjILzPa2ReX6l/view?usp=sharing",
+    "preview": "index.html#d32-1",
+    "ink": {
+      "path": "墨水屏版/09 词义详查与词源/32 日本国語大辞典 第2版.zip",
+      "bytes": 805030127,
+      "sha256": "1c70685be8253c2c2509909a13449a30a83edc4bd121280a62ae717bce644429",
+      "drive": "https://drive.google.com/file/d/1fW3LaMxpS1eSzkLm0Tu1DwY5ZuOEMTJi/view?usp=sharing",
+      "preview": "ink.html#d32-1"
+    }
   },
   {
-    "id": 39,
+    "id": 33,
     "title": "語源由来辞典",
-    "path": "09 词义详查与词源/39 語源由来辞典.zip",
     "format": "Yomitan",
-    "bytes": 853838,
+    "category": "词义详查与词源",
     "words": [
       "さようなら",
       "醍醐味",
@@ -854,104 +1188,24 @@
       "合羽",
       "目白押し"
     ],
-    "category": "词义详查与词源",
-    "preview": "index.html#27-1",
-    "sha256": "c828b8454fb92a44596ca7637f572f50f9ffcd57b8da93062522127c51b6806b"
+    "path": "普通版/09 词义详查与词源/33 語源由来辞典.zip",
+    "bytes": 856110,
+    "sha256": "d6e0adb4d0e40fd27d1c4e4e9ce4d81a6011938a8d3ecae60188d5f6b51b7c7f",
+    "drive": "https://drive.google.com/file/d/17fJRNtiq71JjrTirF-bxJjh1QGfd_iqP/view?usp=sharing",
+    "preview": "index.html#d33-1",
+    "ink": {
+      "path": "墨水屏版/09 词义详查与词源/33 語源由来辞典.zip",
+      "bytes": 856477,
+      "sha256": "2525ef096c476f2f0c1f695a5b51bd94961432bf0332820d5bb5e4d551e8a2ba",
+      "drive": "https://drive.google.com/file/d/16kq-5N5ypzpgHtztZJ9s6bm4qi6Mq0jI/view?usp=sharing",
+      "preview": "ink.html#d33-1"
+    }
   },
   {
-    "id": 40,
-    "title": "新選漢和辞典",
-    "path": "10 汉字读写与用字/40 新選漢和辞典.zip",
-    "format": "Yomitan",
-    "bytes": 59206521,
-    "words": [
-      "愛",
-      "道",
-      "誠",
-      "楽",
-      "龍",
-      "明",
-      "夢",
-      "桜",
-      "学",
-      "鬱"
-    ],
-    "category": "汉字读写与用字",
-    "preview": "index.html#14-1",
-    "sha256": "cf8e9a204cbb76a2be9f32078b59e8bc7b14fd573bd0f634c9be813cbc1d225b"
-  },
-  {
-    "id": 41,
-    "title": "旺文社漢字典 第4版",
-    "path": "10 汉字读写与用字/41 旺文社漢字典 第4版.zip",
-    "format": "MDX",
-    "bytes": 180479704,
-    "words": [
-      "義",
-      "誠",
-      "志",
-      "読",
-      "優",
-      "春",
-      "心",
-      "風",
-      "求道",
-      "学問"
-    ],
-    "category": "汉字读写与用字",
-    "preview": "index.html#66-1",
-    "sha256": "196894dac7fd9aaa0fb3a1c2b08913e4ffb6d091393f49e34e87734822eb34ca"
-  },
-  {
-    "id": 42,
-    "title": "漢字源 改訂第5版",
-    "path": "10 汉字读写与用字/42 漢字源 改訂第5版.zip",
-    "format": "Yomitan",
-    "bytes": 16759783,
-    "words": [
-      "聞",
-      "武",
-      "美",
-      "祭",
-      "鳴",
-      "習",
-      "初",
-      "休",
-      "望",
-      "影"
-    ],
-    "category": "汉字读写与用字",
-    "preview": "index.html#15-1",
-    "sha256": "b56dd258ccc210c232318536478b67a03d9c4807ceb9dab60c932f05af7c772d"
-  },
-  {
-    "id": 43,
-    "title": "漢検漢字辞典 第2版",
-    "path": "10 汉字读写与用字/43 漢検漢字辞典 第2版.zip",
-    "format": "Yomitan",
-    "bytes": 40026683,
-    "words": [
-      "鬱",
-      "桜",
-      "読",
-      "裁",
-      "曖",
-      "昇",
-      "聞",
-      "愛",
-      "鑑",
-      "徹底"
-    ],
-    "category": "汉字读写与用字",
-    "preview": "index.html#68-1",
-    "sha256": "d7c4910adcea3ae17dae0a798da0c502617fa7b623a4b34e9697e6f04de68646"
-  },
-  {
-    "id": 44,
+    "id": 34,
     "title": "使える！用字用語辞典 第2版",
-    "path": "10 汉字读写与用字/44 使える！用字用語辞典 第2版.zip",
-    "format": "MDX",
-    "bytes": 55297856,
+    "format": "Yomitan",
+    "category": "汉字读写与用字",
     "words": [
       "しんにゅう",
       "あう",
@@ -964,16 +1218,144 @@
       "こえる",
       "かたい"
     ],
-    "category": "汉字读写与用字",
-    "preview": "index.html#98-1",
-    "sha256": "6ee1efc86330386020ce6b5edc9fada8da9e89468c9ca8c0576cf28c48fc8979"
+    "path": "普通版/10 汉字读写与用字/34 使える！用字用語辞典 第2版.zip",
+    "bytes": 9426752,
+    "sha256": "26bfea0b0b8d8b2d9f8e896a7f2b4f8f3e7af84ef925800d90faaea706771dd1",
+    "drive": "https://drive.google.com/file/d/1GU1vWPWAGL2Edi1OB-Wz5wbIYRfzDnvk/view?usp=sharing",
+    "preview": "index.html#d34-1",
+    "ink": {
+      "path": "墨水屏版/10 汉字读写与用字/34 使える！用字用語辞典 第2版.zip",
+      "bytes": 9427090,
+      "sha256": "007aa113d123660c18f35ce8ce4c84ea31a5e5ec9a3c52266b69bac4ad20aaba",
+      "drive": "https://drive.google.com/file/d/1aj8WTqLgsnbvB_EfjqTGzvPtWPsciAaM/view?usp=sharing",
+      "preview": "ink.html#d34-1"
+    }
   },
   {
-    "id": 45,
-    "title": "NHK アクセント",
-    "path": "11 声调与重音/45 NHK アクセント.zip",
+    "id": 40,
+    "title": "新選漢和辞典",
     "format": "Yomitan",
-    "bytes": 6051422,
+    "category": "汉字读写与用字",
+    "words": [
+      "愛",
+      "道",
+      "誠",
+      "楽",
+      "龍",
+      "明",
+      "夢",
+      "桜",
+      "学",
+      "鬱"
+    ],
+    "path": "普通版/10 汉字读写与用字/40 新選漢和辞典.zip",
+    "bytes": 58459885,
+    "sha256": "e5c1e88fd0ef324d90cb089199814e6887ca8cb5da1b5c751d00886dd1644845",
+    "drive": "https://drive.google.com/file/d/1t_aULW0dN0zJmlGPMLC6mKAkRolc6D1A/view?usp=sharing",
+    "preview": "index.html#d40-1",
+    "ink": {
+      "path": "墨水屏版/10 汉字读写与用字/40 新選漢和辞典.zip",
+      "bytes": 58460155,
+      "sha256": "b0ae4626ff6183f4ec15c334c0ac864d94934e2164a06c9c4621aaa738858cef",
+      "drive": "https://drive.google.com/file/d/1RZIoL7MlbPoG_Yf52GvfXZSXdgkA99mg/view?usp=sharing",
+      "preview": "ink.html#d40-1"
+    }
+  },
+  {
+    "id": 41,
+    "title": "旺文社漢字典 第4版",
+    "format": "Yomitan",
+    "category": "汉字读写与用字",
+    "words": [
+      "義",
+      "誠",
+      "志",
+      "読",
+      "優",
+      "春",
+      "心",
+      "風",
+      "求道",
+      "学問"
+    ],
+    "path": "普通版/10 汉字读写与用字/41 旺文社漢字典 第4版.zip",
+    "bytes": 207631582,
+    "sha256": "e1949d51d557f54e58a00a5ef2bb8e4887c7ea5859793e0bcc47229c30fb86c2",
+    "drive": "https://drive.google.com/file/d/1Bt7dZ4iUZmv36edo6uUyxy_Q-ilNVvjy/view?usp=sharing",
+    "preview": "index.html#d41-1",
+    "ink": {
+      "path": "墨水屏版/10 汉字读写与用字/41 旺文社漢字典 第4版.zip",
+      "bytes": 207631969,
+      "sha256": "e2ef5a2202476e6e8a2dd9d4d0ef218fb45422d58cd47a160a92f0961ef77063",
+      "drive": "https://drive.google.com/file/d/1SQZg8DnWXc9JgrBj40YNS2B3z51U3Ece/view?usp=sharing",
+      "preview": "ink.html#d41-1"
+    }
+  },
+  {
+    "id": 42,
+    "title": "漢字源 改訂第5版",
+    "format": "Yomitan",
+    "category": "汉字读写与用字",
+    "words": [
+      "聞",
+      "武",
+      "美",
+      "祭",
+      "鳴",
+      "習",
+      "初",
+      "休",
+      "望",
+      "影"
+    ],
+    "path": "普通版/10 汉字读写与用字/42 漢字源 改訂第5版.zip",
+    "bytes": 16541369,
+    "sha256": "ef82ca9ca215407c0331b2ddf7e8792eefede62549d6ecb9306cead0fcf46e37",
+    "drive": "https://drive.google.com/file/d/1rxD35LC544QHiVc9N7fcCPPNzVmVY17P/view?usp=sharing",
+    "preview": "index.html#d42-1",
+    "ink": {
+      "path": "墨水屏版/10 汉字读写与用字/42 漢字源 改訂第5版.zip",
+      "bytes": 16541422,
+      "sha256": "9c3ed648d219cb90eed283cb11e606cc637d5016d207cff9cdf1a589d2275be9",
+      "drive": "https://drive.google.com/file/d/1RbJVuxyLfanPa4lM1iBDmmrv6R66PC9P/view?usp=sharing",
+      "preview": "ink.html#d42-1"
+    }
+  },
+  {
+    "id": 43,
+    "title": "漢検漢字辞典 第2版",
+    "format": "Yomitan",
+    "category": "汉字读写与用字",
+    "words": [
+      "鬱",
+      "桜",
+      "読",
+      "裁",
+      "曖",
+      "昇",
+      "聞",
+      "愛",
+      "鑑",
+      "徹底"
+    ],
+    "path": "普通版/10 汉字读写与用字/43 漢検漢字辞典 第2版.zip",
+    "bytes": 39662919,
+    "sha256": "3506d1a26c785887a9cade4b4ccd9c2be1d4413c81b6c975bfedb01e90075235",
+    "drive": "https://drive.google.com/file/d/1LY8dHrnwAtmc0meXpT7tswAzYsic6SlI/view?usp=sharing",
+    "preview": "index.html#d43-1",
+    "ink": {
+      "path": "墨水屏版/10 汉字读写与用字/43 漢検漢字辞典 第2版.zip",
+      "bytes": 39663414,
+      "sha256": "cf7c1da3f1482e0330bdf2f1ff82e14f1fd9835308d6ec878745fabe97179291",
+      "drive": "https://drive.google.com/file/d/1mwlxAz0SOFGLAU9zdbs_DUquvQT7E09H/view?usp=sharing",
+      "preview": "ink.html#d43-1"
+    }
+  },
+  {
+    "id": 44,
+    "title": "NHK アクセント",
+    "format": "Yomitan",
+    "category": "声调与重音",
     "words": [
       "雨",
       "飴",
@@ -986,16 +1368,24 @@
       "明日",
       "読む"
     ],
-    "category": "声调与重音",
-    "preview": "index.html#3-1",
-    "sha256": "a2ffcf0f9c0a9c9202e200b88417490867f179e1ddad2de8612edd494bb307f2"
+    "path": "普通版/11 声调与重音/44 NHK アクセント.zip",
+    "bytes": 6092422,
+    "sha256": "24a5b496d67b379328870f67cae0ad0b1e13d3b22267cceabe9ed7a16aa29391",
+    "drive": "https://drive.google.com/file/d/1vt66F0U7s3tTT2XjFE-2L9gMZDiElwTQ/view?usp=sharing",
+    "preview": "index.html#d44-1",
+    "ink": {
+      "path": "墨水屏版/11 声调与重音/44 NHK アクセント.zip",
+      "bytes": 6092809,
+      "sha256": "73b93daa4a77550a653af2671084fd052a88b70350e013e2291ca8c4cd9d2faa",
+      "drive": "https://drive.google.com/file/d/1nS3WylnqOGm7k_-SBurARu5vrVU_hEmC/view?usp=sharing",
+      "preview": "ink.html#d44-1"
+    }
   },
   {
-    "id": 46,
+    "id": 54,
     "title": "アクセント辞典 v2",
-    "path": "11 声调与重音/46 アクセント辞典 v2.zip",
     "format": "Yomitan",
-    "bytes": 3194636,
+    "category": "声调与重音",
     "words": [
       "花",
       "鼻",
@@ -1008,16 +1398,24 @@
       "面白い",
       "図書館"
     ],
-    "category": "声调与重音",
-    "preview": "index.html#5-1",
-    "sha256": "39204bc769da9546107452ac8a998103e26da5d52a4f1594ad915dbbf802eb42"
+    "path": "普通版/11 声调与重音/54 アクセント辞典 v2.zip",
+    "bytes": 3199488,
+    "sha256": "0bd715fbba94a563e0c2fea19dde59f70d21f23ac76a1f2a5fcbfd2d92542931",
+    "drive": "https://drive.google.com/file/d/1sPTgf1Hhg07WqNe__EOsMsVHMMKSY1OW/view?usp=sharing",
+    "preview": "index.html#d54-1",
+    "ink": {
+      "path": "墨水屏版/11 声调与重音/54 アクセント辞典 v2.zip",
+      "bytes": 3199488,
+      "sha256": "0bd715fbba94a563e0c2fea19dde59f70d21f23ac76a1f2a5fcbfd2d92542931",
+      "drive": "https://drive.google.com/file/d/12yZh4F9zMhHfOwzFuEjrPNoTHz0XvhyJ/view?usp=sharing",
+      "preview": "ink.html#d54-1"
+    }
   },
   {
-    "id": 47,
+    "id": 55,
     "title": "三省堂 第8版",
-    "path": "11 声调与重音/47 三省堂 第8版.zip",
     "format": "Yomitan",
-    "bytes": 943126,
+    "category": "声调与重音",
     "words": [
       "秋",
       "飽き",
@@ -1030,16 +1428,24 @@
       "気持ち",
       "電話"
     ],
-    "category": "声调与重音",
-    "preview": "index.html#6-1",
-    "sha256": "0481b5605da7b2ba981561b5fb5dd3c22c4620de62efbd5fede97235c6045247"
+    "path": "普通版/11 声调与重音/55 三省堂 第8版.zip",
+    "bytes": 938648,
+    "sha256": "5c8b9e54fbdfbb3363922b9b4cd235451ec9084a9fd3d3805775ca860863cb1d",
+    "drive": "https://drive.google.com/file/d/1Og-YRBpZ6Bo13TWzkBvAJjraSfDyWH50/view?usp=sharing",
+    "preview": "index.html#d55-1",
+    "ink": {
+      "path": "墨水屏版/11 声调与重音/55 三省堂 第8版.zip",
+      "bytes": 938648,
+      "sha256": "5c8b9e54fbdfbb3363922b9b4cd235451ec9084a9fd3d3805775ca860863cb1d",
+      "drive": "https://drive.google.com/file/d/1f6nvHsDAg0Msrsf_RwGNeXdPFRwXEDx3/view?usp=sharing",
+      "preview": "ink.html#d55-1"
+    }
   },
   {
-    "id": 48,
+    "id": 56,
     "title": "Kotu Pitch",
-    "path": "11 声调与重音/48 Kotu Pitch.zip",
     "format": "Yomitan",
-    "bytes": 12093266,
+    "category": "声调与重音",
     "words": [
       "アクセント",
       "テレビ",
@@ -1052,38 +1458,24 @@
       "ハンバーガー",
       "スマホ"
     ],
-    "category": "声调与重音",
-    "preview": "index.html#4-1",
-    "sha256": "e8425fc44a32e8a8857e56751d020312e07b956a6033b65c9d1d7ef72492b20f"
-  },
-  {
-    "id": 49,
-    "title": "Jiten 综合词频",
-    "path": "12 词频/49 Jiten 综合词频.zip",
-    "format": "Yomitan",
-    "bytes": 8140412,
-    "words": [
-      "雨",
-      "まさか",
-      "読む",
-      "ありがとう",
-      "呟く",
-      "微笑む",
-      "必殺技",
-      "魔王",
-      "齟齬",
-      "逡巡"
-    ],
-    "category": "词频",
-    "preview": "index.html#108-1",
-    "sha256": "7b81f6dbc2f0f9815409c4fb91c41252ce93a1c725a59e5b9b6e795e269bab1b"
+    "path": "普通版/11 声调与重音/56 Kotu Pitch.zip",
+    "bytes": 11532493,
+    "sha256": "183bbb8df7238c6889bf4c9778650ad380726578925a6a6320560ccaa12b1156",
+    "drive": "https://drive.google.com/file/d/1sPHDZypTDetJe-7eFkwjvLcgevUgBzX_/view?usp=sharing",
+    "preview": "index.html#d56-1",
+    "ink": {
+      "path": "墨水屏版/11 声调与重音/56 Kotu Pitch.zip",
+      "bytes": 11532493,
+      "sha256": "183bbb8df7238c6889bf4c9778650ad380726578925a6a6320560ccaa12b1156",
+      "drive": "https://drive.google.com/file/d/1A7RMzCleMBlqwNfEOdVZ5013rG_qyE5i/view?usp=sharing",
+      "preview": "ink.html#d56-1"
+    }
   },
   {
     "id": 50,
-    "title": "Jiten 小说词频",
-    "path": "12 词频/50 Jiten 小说词频.zip",
+    "title": "Jiten 综合词频",
     "format": "Yomitan",
-    "bytes": 5722302,
+    "category": "词频",
     "words": [
       "雨",
       "まさか",
@@ -1096,16 +1488,24 @@
       "齟齬",
       "逡巡"
     ],
-    "category": "词频",
-    "preview": "index.html#109-1",
-    "sha256": "e91d77afa5b4e7ea000737aa91f04dca4e3d413b745214c5eb28437f044bad37"
+    "path": "普通版/12 词频/50 Jiten 综合词频.zip",
+    "bytes": 8140412,
+    "sha256": "7b81f6dbc2f0f9815409c4fb91c41252ce93a1c725a59e5b9b6e795e269bab1b",
+    "drive": "https://drive.google.com/file/d/1EyNlUa_oWmxM_K6_wHbrDbmezEXMZsPK/view?usp=sharing",
+    "preview": "index.html#d50-1",
+    "ink": {
+      "path": "墨水屏版/12 词频/50 Jiten 综合词频.zip",
+      "bytes": 8261459,
+      "sha256": "2034ce0b61b67ae7ee9a46e96c65a061de9d785cca215fb78d9de8f85c1521a7",
+      "drive": "https://drive.google.com/file/d/1tYLXKInMUQ0IsPKPU_cEoJDX270ojmjr/view?usp=sharing",
+      "preview": "ink.html#d50-1"
+    }
   },
   {
     "id": 51,
-    "title": "Jiten 动画词频",
-    "path": "12 词频/51 Jiten 动画词频.zip",
+    "title": "JPDBv2㋕",
     "format": "Yomitan",
-    "bytes": 3377342,
+    "category": "词频",
     "words": [
       "雨",
       "まさか",
@@ -1118,16 +1518,24 @@
       "齟齬",
       "逡巡"
     ],
-    "category": "词频",
-    "preview": "index.html#110-1",
-    "sha256": "fa72464abcee98be2b5e34f1a0a7470ee6346237ab71854663f1b7e2db600aff"
+    "path": "普通版/12 词频/51 JPDBv2㋕.zip",
+    "bytes": 6224989,
+    "sha256": "57e0cde64f13fa600e895a6ae19a70ac586d9b65c80abd9ab2f89494ad06bbe2",
+    "drive": "https://drive.google.com/file/d/1VnYx_KpaBTt8JVu7MAHIeOHLLtUQH2rB/view?usp=sharing",
+    "preview": "index.html#d51-1",
+    "ink": {
+      "path": "墨水屏版/12 词频/51 JPDBv2㋕.zip",
+      "bytes": 6235599,
+      "sha256": "1df294f2eb00cf437be6399ff9c4c2fbec8628e31f433b7003ca9d1853a0049e",
+      "drive": "https://drive.google.com/file/d/1ShZZDFQ7AGl1pVBDoKzjmsa3F28g7-w2/view?usp=sharing",
+      "preview": "ink.html#d51-1"
+    }
   },
   {
     "id": 52,
-    "title": "JPDBv2㋕",
-    "path": "12 词频/52 JPDBv2㋕.zip",
+    "title": "Jiten 小说词频",
     "format": "Yomitan",
-    "bytes": 6224989,
+    "category": "词频",
     "words": [
       "雨",
       "まさか",
@@ -1140,60 +1548,114 @@
       "齟齬",
       "逡巡"
     ],
-    "category": "词频",
-    "preview": "index.html#111-1",
-    "sha256": "57e0cde64f13fa600e895a6ae19a70ac586d9b65c80abd9ab2f89494ad06bbe2"
+    "path": "普通版/12 词频/52 Jiten 小说词频.zip",
+    "bytes": 5722302,
+    "sha256": "e91d77afa5b4e7ea000737aa91f04dca4e3d413b745214c5eb28437f044bad37",
+    "drive": "https://drive.google.com/file/d/1MJuoV_M8M-VxMkSBkbzQnzGqYfFKz5rC/view?usp=sharing",
+    "preview": "index.html#d52-1",
+    "ink": {
+      "path": "墨水屏版/12 词频/52 Jiten 小说词频.zip",
+      "bytes": 5806006,
+      "sha256": "18628c381acf0a8232272b8c7d3fa22908523073a8e2eabc82e70d194638cd12",
+      "drive": "https://drive.google.com/file/d/1oBT7te_zHBlbZFVsxl_UVSZtZkXr7VU4/view?usp=sharing",
+      "preview": "ink.html#d52-1"
+    }
   },
   {
     "id": 53,
-    "title": "小学館 日中辞典 第3版",
-    "path": "13 日汉翻译与双解/53 小学館 日中辞典 第3版.zip",
+    "title": "Jiten 动画词频",
     "format": "Yomitan",
-    "bytes": 27669518,
+    "category": "词频",
+    "words": [
+      "雨",
+      "まさか",
+      "読む",
+      "ありがとう",
+      "呟く",
+      "微笑む",
+      "必殺技",
+      "魔王",
+      "齟齬",
+      "逡巡"
+    ],
+    "path": "普通版/12 词频/53 Jiten 动画词频.zip",
+    "bytes": 3377342,
+    "sha256": "fa72464abcee98be2b5e34f1a0a7470ee6346237ab71854663f1b7e2db600aff",
+    "drive": "https://drive.google.com/file/d/19a5Y-uplkuiaHKu3Y9SqMdFMzBJd9t09/view?usp=sharing",
+    "preview": "index.html#d53-1",
+    "ink": {
+      "path": "墨水屏版/12 词频/53 Jiten 动画词频.zip",
+      "bytes": 3458961,
+      "sha256": "92f04c2e968f3cf3d8ccd00f778eed08169d59770f3b3f99afbd92c85fc37202",
+      "drive": "https://drive.google.com/file/d/1Y1lEasVqEizMVvEWlN7pU0g0s9NQeate/view?usp=sharing",
+      "preview": "ink.html#d53-1"
+    }
+  },
+  {
+    "id": 45,
+    "title": "新世纪日汉双解大辞典",
+    "format": "Yomitan",
+    "category": "日汉翻译与双解",
+    "words": [
+      "見立て",
+      "手当て",
+      "切ない",
+      "懐かしい",
+      "受ける",
+      "諦める",
+      "気の毒",
+      "偶然",
+      "もどかしい",
+      "日"
+    ],
+    "path": "普通版/13 日汉翻译与双解/45 新世纪日汉双解大辞典.zip",
+    "bytes": 33806186,
+    "sha256": "b749187826d4500893e7a90956216d844e48f5ad54c8a21bcf510b2005c5749d",
+    "drive": "https://drive.google.com/file/d/1HV6hBGaxJZOa2k6EG6GStdSzPjbT4XNX/view?usp=sharing",
+    "preview": "index.html#d45-1",
+    "ink": {
+      "path": "墨水屏版/13 日汉翻译与双解/45 新世纪日汉双解大辞典.zip",
+      "bytes": 33806388,
+      "sha256": "c637a77a20c98ead1eef037bd17422e8e18d40f2ed797447295e5c952f9439bd",
+      "drive": "https://drive.google.com/file/d/1ppyHvCN5ApbJnU8M4fXHQA-CrRCjBFtA/view?usp=sharing",
+      "preview": "ink.html#d45-1"
+    }
+  },
+  {
+    "id": 46,
+    "title": "小学館 日中辞典 第3版",
+    "format": "Yomitan",
+    "category": "日汉翻译与双解",
     "words": [
       "猫",
-      "うだる",
       "走る",
       "気になる",
-      "さすが",
-      "おかげ",
       "見当",
       "手配",
       "断る",
-      "ちょっと"
+      "ちょっと",
+      "行く",
+      "やわ",
+      "果たして"
     ],
-    "category": "日汉翻译与双解",
-    "preview": "index.html#88-1",
-    "sha256": "485f9ac9eab425793ebfb5c64060f2ba0c5ee0460b9ea692900a5ae03a89f871"
+    "path": "普通版/13 日汉翻译与双解/46 小学館 日中辞典 第3版.zip",
+    "bytes": 23580190,
+    "sha256": "f4340a9f726c5c88fab3d8ad619c5793dab3d6a4b94c9ce0c1151e2a62878a46",
+    "drive": "https://drive.google.com/file/d/1bKiVO9iRrVmD42Z3-ORa9FZ1oEf4Emcq/view?usp=sharing",
+    "preview": "index.html#d46-1",
+    "ink": {
+      "path": "墨水屏版/13 日汉翻译与双解/46 小学館 日中辞典 第3版.zip",
+      "bytes": 23580451,
+      "sha256": "d952a3834b6617041d8b77d3a3e31f749aa98cb0db48c8db17735d28d710a5d9",
+      "drive": "https://drive.google.com/file/d/18tiFOJJOgVqTedoPpYIlhmaHWL3zMDYc/view?usp=sharing",
+      "preview": "ink.html#d46-1"
+    }
   },
   {
-    "id": 54,
-    "title": "三省堂 クラウン日中辞典",
-    "path": "13 日汉翻译与双解/54 三省堂 クラウン日中辞典.zip",
-    "format": "MDX",
-    "bytes": 9373464,
-    "words": [
-      "すみません",
-      "結構",
-      "よろしく",
-      "どうぞ",
-      "無理",
-      "遠慮",
-      "心配",
-      "せっかく",
-      "どうして",
-      "元気"
-    ],
-    "category": "日汉翻译与双解",
-    "preview": "index.html#87-1",
-    "sha256": "e21dffdde9e2c524db9fed35c83d3f4c051463826116544ca4195aafe043c68d"
-  },
-  {
-    "id": 55,
+    "id": 47,
     "title": "明镜日汉双解辞典",
-    "path": "13 日汉翻译与双解/55 明镜日汉双解辞典.zip",
     "format": "Yomitan",
-    "bytes": 14147123,
+    "category": "日汉翻译与双解",
     "words": [
       "見立て",
       "手当て",
@@ -1206,30 +1668,47 @@
       "おもむろに",
       "ことさら"
     ],
-    "category": "日汉翻译与双解",
-    "preview": "index.html#33-1",
-    "sha256": "ece5a1618f849f75d0e7e016d07aff2a8b114a53d6bd177cdc9b7b6c813b95cf"
+    "path": "普通版/13 日汉翻译与双解/47 明镜日汉双解辞典.zip",
+    "bytes": 13970127,
+    "sha256": "3ae15299ab54c2613ac1fe4361b4416c0970f7ad014f8e7868c94bc0fc65da5a",
+    "drive": "https://drive.google.com/file/d/1OlPfFJTl8s3ZBgC9RsyKKylw6nUOtjTD/view?usp=sharing",
+    "preview": "index.html#d47-1",
+    "ink": {
+      "path": "墨水屏版/13 日汉翻译与双解/47 明镜日汉双解辞典.zip",
+      "bytes": 13970394,
+      "sha256": "7465b979ab04e9335381a7c1817df2cf3a5bec38423484b8dcb8f0930a5b67fc",
+      "drive": "https://drive.google.com/file/d/1aEj8FFxJW5wJSD5qpgNKoCQGaG-8Ontq/view?usp=sharing",
+      "preview": "ink.html#d47-1"
+    }
   },
   {
-    "id": 56,
-    "title": "新世纪日汉双解大辞典",
-    "path": "13 日汉翻译与双解/56 新世纪日汉双解大辞典.zip",
+    "id": 48,
+    "title": "三省堂 クラウン日中辞典",
     "format": "Yomitan",
-    "bytes": 35943456,
-    "words": [
-      "見立て",
-      "手当て",
-      "切ない",
-      "懐かしい",
-      "受ける",
-      "やはり",
-      "諦める",
-      "ためらう",
-      "気の毒",
-      "偶然"
-    ],
     "category": "日汉翻译与双解",
-    "preview": "index.html#91-1",
-    "sha256": "52959c5c54d80c6b1b45059a07580198ca0ab9ac4d211fce802e3b63beb1680c"
+    "words": [
+      "すみません",
+      "結構",
+      "よろしく",
+      "どうぞ",
+      "無理",
+      "遠慮",
+      "心配",
+      "せっかく",
+      "どうして",
+      "元気"
+    ],
+    "path": "普通版/13 日汉翻译与双解/48 三省堂 クラウン日中辞典.zip",
+    "bytes": 15524195,
+    "sha256": "6af12b99aa91482986dc6f5a50891af450042ee271e97c427d1e1f50605557e4",
+    "drive": "https://drive.google.com/file/d/1EB3zeGjGYbnXjuOgF_swlRtmsEjwFixL/view?usp=sharing",
+    "preview": "index.html#d48-1",
+    "ink": {
+      "path": "墨水屏版/13 日汉翻译与双解/48 三省堂 クラウン日中辞典.zip",
+      "bytes": 15524458,
+      "sha256": "3191d34a54e0bfce420094f411a2ec1c040e9b73db5dfe1f8619f456614e94e4",
+      "drive": "https://drive.google.com/file/d/1BWttVCGbgTkHJrI8by9W4VM2vwhLdqdk/view?usp=sharing",
+      "preview": "ink.html#d48-1"
+    }
   }
 ]
